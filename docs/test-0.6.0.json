@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-17",
+  "version": "0.6.0",
+  "os": "Rocky Linux 10.3",
+  "model": "qwen3:1.7b",
+  "docker": "29.10.2",
+  "compose": "5.8.1",
+  "ollama_cpu_limit": 2,
+  "ollama_memory_gib": 3,
+  "scope": "CPU integration with Ollama and Mailpit, GPU Compose configuration only",
+  "attempts": [
+    {
+      "phase": "up",
+      "result": "Buildx local config unreadable",
+      "cleanup": true
+    },
+    {
+      "docker_config": "isolated",
+      "exit_code": 0
+    }
+  ],
+  "events": [
+    {
+      "event": "start",
+      "available_mib": 5735
+    },
+    {
+      "event": "ready",
+      "boot_ms": 76475,
+      "warmup": "valid",
+      "warmup_ms": 27766,
+      "mail": 0,
+      "assets": true
+    },
+    {
+      "event": "unit",
+      "passed": 47
+    },
+    {
+      "event": "post",
+      "n": 1,
+      "department": "help-desk",
+      "api_ms": 4657,
+      "preview": true,
+      "mail": 1
+    },
+    {
+      "event": "post",
+      "n": 2,
+      "department": "kadry",
+      "api_ms": 4772,
+      "preview": true,
+      "mail": 2
+    },
+    {
+      "event": "finish",
+      "verified": 2,
+      "missing_token": 404,
+      "cross_token": 404,
+      "restarts": 0,
+      "oom": false,
+      "min_available_mib": 3572
+    },
+    {
+      "event": "gpu_compose",
+      "model": "qwen3:8b",
+      "policy": "guarded",
+      "memory_gib": 16,
+      "warmup": true,
+      "gpus": 1
+    },
+    {
+      "event": "gate",
+      "basic": 401,
+      "denied": 404,
+      "content_type": 415,
+      "limit": 413,
+      "rate": 429,
+      "preview": true,
+      "mail": 3,
+      "loopback": true,
+      "api_restarted": false,
+      "network": "isolated",
+      "selinux_enforcing": true
+    },
+    {
+      "event": "removed",
+      "credentials_removed": true,
+      "min_available_mib": 3572
+    }
+  ]
+}

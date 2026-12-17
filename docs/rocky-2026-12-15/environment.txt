@@ -1,0 +1,8 @@
+ready_seconds=77
+limits_nanoCPU_memory_memorySwap=2000000000 3221225472 3221225472
+mem_available_before_kib=6093524
+min_startup_MemAvailable_kib=3964244
+NAME          ID              SIZE      MODIFIED       
+qwen3:1.7b    8f68893c685c    1.4 GB    11 seconds ago    
+min_MemAvailable_kib=3526984
+OOMKilled=false restart_count=0

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-17",
+  "version": "0.5.1",
+  "model": "qwen3:1.7b",
+  "events": [
+    {
+      "event": "start",
+      "available_mib": 4843
+    },
+    {
+      "event": "ready",
+      "boot_ms": 75210,
+      "warmup": "valid",
+      "warmup_ms": 30478,
+      "mail": 0,
+      "assets": true
+    },
+    {
+      "event": "unit",
+      "passed": 44
+    },
+    {
+      "event": "post",
+      "n": 1,
+      "department": "help-desk",
+      "api_ms": 4983,
+      "preview": true,
+      "mail": 1
+    },
+    {
+      "event": "post",
+      "n": 2,
+      "department": "kadry",
+      "api_ms": 5081,
+      "preview": true,
+      "mail": 2
+    },
+    {
+      "event": "finish",
+      "verified": 2,
+      "missing_token": 404,
+      "cross_token": 404,
+      "restarts": 0,
+      "oom": false,
+      "min_available_mib": 3553
+    },
+    {
+      "event": "removed"
+    }
+  ]
+}

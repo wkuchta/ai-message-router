@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-15",
+  "winner": "EN",
+  "ollama": "0.40.22",
+  "parameters": {
+    "A": {
+      "model": "qwen3:1.7b",
+      "id": "8f68893c685c",
+      "policy": "pl",
+      "cpus": 2,
+      "ollama_limit_bytes": 3221225472,
+      "prompt_sha256": "7431e3755aa63ff3487a5d6f91159503a5388d2d36f7e83979e876844597a927",
+      "oom_killed": false,
+      "restarts": 0
+    },
+    "B": {
+      "model": "qwen3:1.7b",
+      "id": "8f68893c685c",
+      "policy": "pl-examples",
+      "cpus": 2,
+      "ollama_limit_bytes": 3221225472,
+      "prompt_sha256": "84d287f8b695d8944f05481831c6dc402343d0acf11e3c63db9f0655c95502e9",
+      "oom_killed": false,
+      "restarts": 0
+    },
+    "C": {
+      "model": "qwen3:4b",
+      "id": "359d7dd4bcda",
+      "policy": "pl",
+      "cpus": 2,
+      "ollama_limit_bytes": 4294967296,
+      "prompt_sha256": "7431e3755aa63ff3487a5d6f91159503a5388d2d36f7e83979e876844597a927",
+      "oom_killed": false,
+      "restarts": 0
+    },
+    "EN": {
+      "model": "qwen3:1.7b",
+      "id": "8f68893c685c",
+      "policy": "en",
+      "cpus": 2,
+      "ollama_limit_bytes": 3221225472,
+      "prompt_sha256": "b9f93a2489fc8e7c3f03b1a9f848300a7dc54cf511a77f2d37cbf03cdfb10b00",
+      "oom_killed": false,
+      "restarts": 0
+    },
+    "hold": {
+      "model": "qwen3:1.7b",
+      "id": "8f68893c685c",
+      "policy": "en",
+      "cpus": 2,
+      "ollama_limit_bytes": 3221225472,
+      "prompt_sha256": "b9f93a2489fc8e7c3f03b1a9f848300a7dc54cf511a77f2d37cbf03cdfb10b00",
+      "oom_killed": false,
+      "restarts": 0
+    }
+  },
+  "cases_sha256": "fb155e3bbb7305a4218939311e6f08c9c62979bcf0bb41af1e914acffd9f9c66",
+  "description": "Wiersze odtworzone z identyfikatora, decyzji, czasu i błędu API lub Mailpit. Dział oczekiwany pochodzi z cases.json. Model z konfiguracji sprawdzonej podczas próby. Czasy w ms.",
+  "resources": {
+    "base": {
+      "peak_gib": 2.077,
+      "cpu_pct": 201.07,
+      "min_vm_gib": 3.3636
+    },
+    "A": {
+      "peak_gib": 2.004,
+      "cpu_pct": 201.48,
+      "min_vm_gib": 3.4022
+    },
+    "B": {
+      "peak_gib": 2.111,
+      "cpu_pct": 201.54,
+      "min_vm_gib": 3.5854
+    },
+    "C": {
+      "peak_gib": 3.424,
+      "cpu_pct": 223.63,
+      "min_vm_gib": 2.905
+    },
+    "EN": {
+      "peak_gib": 2.108,
+      "cpu_pct": 200.61,
+      "min_vm_gib": 3.9009
+    },
+    "hold": {
+      "peak_gib": 2.201,
+      "cpu_pct": 218,
+      "min_vm_gib": 4.0692
+    }
+  }
+}

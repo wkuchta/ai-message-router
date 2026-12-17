@@ -1,0 +1,458 @@
+{
+  "models": [],
+  "cases": 25,
+  "correct_routes": 0,
+  "accuracy_pct": 0.0,
+  "misrouted": 0,
+  "verified_mail": 0,
+  "api_errors": 25,
+  "mail_errors": 0,
+  "passed": 0,
+  "matrix": {
+    "human-resources": {
+      "human-resources": 0,
+      "kadry": 0,
+      "help-desk": 0,
+      "it": 0,
+      "other": 0
+    },
+    "kadry": {
+      "human-resources": 0,
+      "kadry": 0,
+      "help-desk": 0,
+      "it": 0,
+      "other": 0
+    },
+    "help-desk": {
+      "human-resources": 0,
+      "kadry": 0,
+      "help-desk": 0,
+      "it": 0,
+      "other": 0
+    },
+    "it": {
+      "human-resources": 0,
+      "kadry": 0,
+      "help-desk": 0,
+      "it": 0,
+      "other": 0
+    },
+    "other": {
+      "human-resources": 0,
+      "kadry": 0,
+      "help-desk": 0,
+      "it": 0,
+      "other": 0
+    }
+  },
+  "failures": [
+    {
+      "id": "c001",
+      "expected": "help-desk",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 504"
+    },
+    {
+      "id": "c002",
+      "expected": "kadry",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 504"
+    },
+    {
+      "id": "c003",
+      "expected": "it",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 504"
+    },
+    {
+      "id": "c004",
+      "expected": "human-resources",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 504"
+    },
+    {
+      "id": "c005",
+      "expected": "other",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 504"
+    },
+    {
+      "id": "c006",
+      "expected": "it",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 504"
+    },
+    {
+      "id": "c007",
+      "expected": "help-desk",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 504"
+    },
+    {
+      "id": "c008",
+      "expected": "human-resources",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c009",
+      "expected": "other",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c010",
+      "expected": "kadry",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c011",
+      "expected": "it",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c012",
+      "expected": "help-desk",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c013",
+      "expected": "kadry",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c014",
+      "expected": "other",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c015",
+      "expected": "human-resources",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c016",
+      "expected": "human-resources",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c017",
+      "expected": "help-desk",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c018",
+      "expected": "other",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c019",
+      "expected": "it",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c020",
+      "expected": "kadry",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c021",
+      "expected": "it",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c022",
+      "expected": "help-desk",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c023",
+      "expected": "kadry",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c024",
+      "expected": "human-resources",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c025",
+      "expected": "other",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    }
+  ],
+  "api_ms": {
+    "first": null,
+    "min": null,
+    "median": null,
+    "p95": null
+  },
+  "rows": [
+    {
+      "id": "c001",
+      "expected": "help-desk",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 504"
+    },
+    {
+      "id": "c002",
+      "expected": "kadry",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 504"
+    },
+    {
+      "id": "c003",
+      "expected": "it",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 504"
+    },
+    {
+      "id": "c004",
+      "expected": "human-resources",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 504"
+    },
+    {
+      "id": "c005",
+      "expected": "other",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 504"
+    },
+    {
+      "id": "c006",
+      "expected": "it",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 504"
+    },
+    {
+      "id": "c007",
+      "expected": "help-desk",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 504"
+    },
+    {
+      "id": "c008",
+      "expected": "human-resources",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c009",
+      "expected": "other",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c010",
+      "expected": "kadry",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c011",
+      "expected": "it",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c012",
+      "expected": "help-desk",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c013",
+      "expected": "kadry",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c014",
+      "expected": "other",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c015",
+      "expected": "human-resources",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c016",
+      "expected": "human-resources",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c017",
+      "expected": "help-desk",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c018",
+      "expected": "other",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c019",
+      "expected": "it",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c020",
+      "expected": "kadry",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c021",
+      "expected": "it",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c022",
+      "expected": "help-desk",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c023",
+      "expected": "kadry",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c024",
+      "expected": "human-resources",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    },
+    {
+      "id": "c025",
+      "expected": "other",
+      "actual": null,
+      "model": null,
+      "api_ms": null,
+      "error": "API HTTP 502"
+    }
+  ]
+}

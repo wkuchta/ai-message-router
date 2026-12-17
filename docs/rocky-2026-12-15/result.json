@@ -1,0 +1,98 @@
+{
+  "models": [
+    "qwen3:1.7b"
+  ],
+  "cases": 25,
+  "correct_routes": 20,
+  "accuracy_pct": 80.0,
+  "misrouted": 5,
+  "verified_mail": 25,
+  "api_errors": 0,
+  "mail_errors": 0,
+  "passed": 20,
+  "matrix": {
+    "human-resources": {
+      "human-resources": 4,
+      "kadry": 0,
+      "help-desk": 1,
+      "it": 0,
+      "other": 0
+    },
+    "kadry": {
+      "human-resources": 0,
+      "kadry": 5,
+      "help-desk": 0,
+      "it": 0,
+      "other": 0
+    },
+    "help-desk": {
+      "human-resources": 0,
+      "kadry": 0,
+      "help-desk": 4,
+      "it": 1,
+      "other": 0
+    },
+    "it": {
+      "human-resources": 0,
+      "kadry": 0,
+      "help-desk": 0,
+      "it": 4,
+      "other": 1
+    },
+    "other": {
+      "human-resources": 0,
+      "kadry": 0,
+      "help-desk": 0,
+      "it": 2,
+      "other": 3
+    }
+  },
+  "failures": [
+    {
+      "id": "c001",
+      "expected": "help-desk",
+      "actual": "it",
+      "model": "qwen3:1.7b",
+      "api_ms": 15884.4,
+      "error": null
+    },
+    {
+      "id": "c008",
+      "expected": "human-resources",
+      "actual": "help-desk",
+      "model": "qwen3:1.7b",
+      "api_ms": 3798.9,
+      "error": null
+    },
+    {
+      "id": "c011",
+      "expected": "it",
+      "actual": "other",
+      "model": "qwen3:1.7b",
+      "api_ms": 4073.5,
+      "error": null
+    },
+    {
+      "id": "c014",
+      "expected": "other",
+      "actual": "it",
+      "model": "qwen3:1.7b",
+      "api_ms": 3757.0,
+      "error": null
+    },
+    {
+      "id": "c018",
+      "expected": "other",
+      "actual": "it",
+      "model": "qwen3:1.7b",
+      "api_ms": 3714.3,
+      "error": null
+    }
+  ],
+  "api_ms": {
+    "first": 15884.4,
+    "min": 2856.1,
+    "median": 4004.6,
+    "p95": 14487.5
+  }
+}

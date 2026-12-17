@@ -1,0 +1,300 @@
+{
+  "models": [
+    "qwen3:1.7b"
+  ],
+  "cases": 25,
+  "correct_routes": 20,
+  "accuracy_pct": 80.0,
+  "misrouted": 5,
+  "verified_mail": 25,
+  "api_errors": 0,
+  "mail_errors": 0,
+  "passed": 20,
+  "matrix": {
+    "human-resources": {
+      "human-resources": 4,
+      "kadry": 0,
+      "help-desk": 1,
+      "it": 0,
+      "other": 0
+    },
+    "kadry": {
+      "human-resources": 0,
+      "kadry": 5,
+      "help-desk": 0,
+      "it": 0,
+      "other": 0
+    },
+    "help-desk": {
+      "human-resources": 0,
+      "kadry": 0,
+      "help-desk": 4,
+      "it": 1,
+      "other": 0
+    },
+    "it": {
+      "human-resources": 0,
+      "kadry": 0,
+      "help-desk": 0,
+      "it": 4,
+      "other": 1
+    },
+    "other": {
+      "human-resources": 0,
+      "kadry": 0,
+      "help-desk": 0,
+      "it": 2,
+      "other": 3
+    }
+  },
+  "failures": [
+    {
+      "id": "c001",
+      "expected": "help-desk",
+      "actual": "it",
+      "model": "qwen3:1.7b",
+      "api_ms": 16409.9,
+      "error": null
+    },
+    {
+      "id": "c008",
+      "expected": "human-resources",
+      "actual": "help-desk",
+      "model": "qwen3:1.7b",
+      "api_ms": 3984.3,
+      "error": null
+    },
+    {
+      "id": "c011",
+      "expected": "it",
+      "actual": "other",
+      "model": "qwen3:1.7b",
+      "api_ms": 3904.7,
+      "error": null
+    },
+    {
+      "id": "c014",
+      "expected": "other",
+      "actual": "it",
+      "model": "qwen3:1.7b",
+      "api_ms": 4200.2,
+      "error": null
+    },
+    {
+      "id": "c018",
+      "expected": "other",
+      "actual": "it",
+      "model": "qwen3:1.7b",
+      "api_ms": 3380.5,
+      "error": null
+    }
+  ],
+  "api_ms": {
+    "first": 16409.9,
+    "min": 3109.6,
+    "median": 3904.7,
+    "p95": 13978.6
+  },
+  "rows": [
+    {
+      "id": "c001",
+      "expected": "help-desk",
+      "actual": "it",
+      "model": "qwen3:1.7b",
+      "api_ms": 16409.9,
+      "error": null
+    },
+    {
+      "id": "c002",
+      "expected": "kadry",
+      "actual": "kadry",
+      "model": "qwen3:1.7b",
+      "api_ms": 4251.3,
+      "error": null
+    },
+    {
+      "id": "c003",
+      "expected": "it",
+      "actual": "it",
+      "model": "qwen3:1.7b",
+      "api_ms": 3401.1,
+      "error": null
+    },
+    {
+      "id": "c004",
+      "expected": "human-resources",
+      "actual": "human-resources",
+      "model": "qwen3:1.7b",
+      "api_ms": 3856,
+      "error": null
+    },
+    {
+      "id": "c005",
+      "expected": "other",
+      "actual": "other",
+      "model": "qwen3:1.7b",
+      "api_ms": 13978.6,
+      "error": null
+    },
+    {
+      "id": "c006",
+      "expected": "it",
+      "actual": "it",
+      "model": "qwen3:1.7b",
+      "api_ms": 3652.3,
+      "error": null
+    },
+    {
+      "id": "c007",
+      "expected": "help-desk",
+      "actual": "help-desk",
+      "model": "qwen3:1.7b",
+      "api_ms": 4686.8,
+      "error": null
+    },
+    {
+      "id": "c008",
+      "expected": "human-resources",
+      "actual": "help-desk",
+      "model": "qwen3:1.7b",
+      "api_ms": 3984.3,
+      "error": null
+    },
+    {
+      "id": "c009",
+      "expected": "other",
+      "actual": "other",
+      "model": "qwen3:1.7b",
+      "api_ms": 3109.6,
+      "error": null
+    },
+    {
+      "id": "c010",
+      "expected": "kadry",
+      "actual": "kadry",
+      "model": "qwen3:1.7b",
+      "api_ms": 3791.5,
+      "error": null
+    },
+    {
+      "id": "c011",
+      "expected": "it",
+      "actual": "other",
+      "model": "qwen3:1.7b",
+      "api_ms": 3904.7,
+      "error": null
+    },
+    {
+      "id": "c012",
+      "expected": "help-desk",
+      "actual": "help-desk",
+      "model": "qwen3:1.7b",
+      "api_ms": 3775.4,
+      "error": null
+    },
+    {
+      "id": "c013",
+      "expected": "kadry",
+      "actual": "kadry",
+      "model": "qwen3:1.7b",
+      "api_ms": 4554.7,
+      "error": null
+    },
+    {
+      "id": "c014",
+      "expected": "other",
+      "actual": "it",
+      "model": "qwen3:1.7b",
+      "api_ms": 4200.2,
+      "error": null
+    },
+    {
+      "id": "c015",
+      "expected": "human-resources",
+      "actual": "human-resources",
+      "model": "qwen3:1.7b",
+      "api_ms": 4024.3,
+      "error": null
+    },
+    {
+      "id": "c016",
+      "expected": "human-resources",
+      "actual": "human-resources",
+      "model": "qwen3:1.7b",
+      "api_ms": 3552.3,
+      "error": null
+    },
+    {
+      "id": "c017",
+      "expected": "help-desk",
+      "actual": "help-desk",
+      "model": "qwen3:1.7b",
+      "api_ms": 4114.8,
+      "error": null
+    },
+    {
+      "id": "c018",
+      "expected": "other",
+      "actual": "it",
+      "model": "qwen3:1.7b",
+      "api_ms": 3380.5,
+      "error": null
+    },
+    {
+      "id": "c019",
+      "expected": "it",
+      "actual": "it",
+      "model": "qwen3:1.7b",
+      "api_ms": 3811.2,
+      "error": null
+    },
+    {
+      "id": "c020",
+      "expected": "kadry",
+      "actual": "kadry",
+      "model": "qwen3:1.7b",
+      "api_ms": 3904.8,
+      "error": null
+    },
+    {
+      "id": "c021",
+      "expected": "it",
+      "actual": "it",
+      "model": "qwen3:1.7b",
+      "api_ms": 3775.1,
+      "error": null
+    },
+    {
+      "id": "c022",
+      "expected": "help-desk",
+      "actual": "help-desk",
+      "model": "qwen3:1.7b",
+      "api_ms": 5531.2,
+      "error": null
+    },
+    {
+      "id": "c023",
+      "expected": "kadry",
+      "actual": "kadry",
+      "model": "qwen3:1.7b",
+      "api_ms": 3938.4,
+      "error": null
+    },
+    {
+      "id": "c024",
+      "expected": "human-resources",
+      "actual": "human-resources",
+      "model": "qwen3:1.7b",
+      "api_ms": 3796.2,
+      "error": null
+    },
+    {
+      "id": "c025",
+      "expected": "other",
+      "actual": "other",
+      "model": "qwen3:1.7b",
+      "api_ms": 3260.2,
+      "error": null
+    }
+  ]
+}

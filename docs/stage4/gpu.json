@@ -1,0 +1,3868 @@
+{
+  "runs/1.7b/examples/result": {
+    "models": [
+      "qwen3:1.7b"
+    ],
+    "cases": 2,
+    "correct_routes": 2,
+    "accuracy_pct": 100.0,
+    "misrouted": 0,
+    "verified_mail": 2,
+    "api_errors": 0,
+    "mail_errors": 0,
+    "passed": 2,
+    "matrix": {
+      "human-resources": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "kadry": {
+        "human-resources": 0,
+        "kadry": 1,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "help-desk": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 1,
+        "it": 0,
+        "other": 0
+      },
+      "it": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "other": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      }
+    },
+    "failures": [],
+    "api_ms": {
+      "first": 324.0,
+      "min": 105.8,
+      "median": 214.9,
+      "p95": 324.0
+    },
+    "rows": [
+      {
+        "id": "c001",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 324.0,
+        "error": null,
+        "elapsed_ms": 326.5
+      },
+      {
+        "id": "c002",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 105.8,
+        "error": null,
+        "elapsed_ms": 108.1
+      }
+    ]
+  },
+  "runs/1.7b/examples/samples": [
+    {
+      "utc": "2026-12-17T06:53:32.483+00:00",
+      "vram_mib": 2641,
+      "gpu_pct": 0,
+      "ollama_ps": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:1.7b    8f68893c685c    1.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    }
+  ],
+  "runs/1.7b/holdout050/result": {
+    "models": [
+      "qwen3:1.7b"
+    ],
+    "cases": 20,
+    "correct_routes": 15,
+    "accuracy_pct": 75.0,
+    "misrouted": 5,
+    "verified_mail": 20,
+    "api_errors": 0,
+    "mail_errors": 0,
+    "passed": 15,
+    "matrix": {
+      "human-resources": {
+        "human-resources": 3,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 1,
+        "other": 0
+      },
+      "kadry": {
+        "human-resources": 0,
+        "kadry": 3,
+        "help-desk": 0,
+        "it": 0,
+        "other": 1
+      },
+      "help-desk": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 4,
+        "it": 0,
+        "other": 0
+      },
+      "it": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 4,
+        "other": 0
+      },
+      "other": {
+        "human-resources": 1,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 2,
+        "other": 1
+      }
+    },
+    "failures": [
+      {
+        "id": "h004",
+        "expected": "other",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 96.9,
+        "error": null,
+        "elapsed_ms": 99.1
+      },
+      {
+        "id": "h011",
+        "expected": "other",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 98.1,
+        "error": null,
+        "elapsed_ms": 100.6
+      },
+      {
+        "id": "h018",
+        "expected": "kadry",
+        "actual": "other",
+        "model": "qwen3:1.7b",
+        "api_ms": 101.7,
+        "error": null,
+        "elapsed_ms": 104.0
+      },
+      {
+        "id": "h019",
+        "expected": "human-resources",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 102.7,
+        "error": null,
+        "elapsed_ms": 105.0
+      },
+      {
+        "id": "h020",
+        "expected": "other",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 101.1,
+        "error": null,
+        "elapsed_ms": 103.6
+      }
+    ],
+    "api_ms": {
+      "first": 113.9,
+      "min": 96.9,
+      "median": 104.0,
+      "p95": 113.9
+    },
+    "rows": [
+      {
+        "id": "h001",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 113.9,
+        "error": null,
+        "elapsed_ms": 116.4
+      },
+      {
+        "id": "h002",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 103.9,
+        "error": null,
+        "elapsed_ms": 106.1
+      },
+      {
+        "id": "h003",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 99.7,
+        "error": null,
+        "elapsed_ms": 102.1
+      },
+      {
+        "id": "h004",
+        "expected": "other",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 96.9,
+        "error": null,
+        "elapsed_ms": 99.1
+      },
+      {
+        "id": "h005",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 101.8,
+        "error": null,
+        "elapsed_ms": 104.0
+      },
+      {
+        "id": "h006",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 109.5,
+        "error": null,
+        "elapsed_ms": 111.7
+      },
+      {
+        "id": "h007",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 141.7,
+        "error": null,
+        "elapsed_ms": 144.4
+      },
+      {
+        "id": "h008",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:1.7b",
+        "api_ms": 99.2,
+        "error": null,
+        "elapsed_ms": 101.6
+      },
+      {
+        "id": "h009",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 104.1,
+        "error": null,
+        "elapsed_ms": 106.5
+      },
+      {
+        "id": "h010",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 111.3,
+        "error": null,
+        "elapsed_ms": 114.0
+      },
+      {
+        "id": "h011",
+        "expected": "other",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 98.1,
+        "error": null,
+        "elapsed_ms": 100.6
+      },
+      {
+        "id": "h012",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 101.5,
+        "error": null,
+        "elapsed_ms": 104.0
+      },
+      {
+        "id": "h013",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 104.2,
+        "error": null,
+        "elapsed_ms": 106.7
+      },
+      {
+        "id": "h014",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 104.6,
+        "error": null,
+        "elapsed_ms": 106.9
+      },
+      {
+        "id": "h015",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 107.2,
+        "error": null,
+        "elapsed_ms": 110.1
+      },
+      {
+        "id": "h016",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 107.6,
+        "error": null,
+        "elapsed_ms": 109.7
+      },
+      {
+        "id": "h017",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 105.1,
+        "error": null,
+        "elapsed_ms": 107.6
+      },
+      {
+        "id": "h018",
+        "expected": "kadry",
+        "actual": "other",
+        "model": "qwen3:1.7b",
+        "api_ms": 101.7,
+        "error": null,
+        "elapsed_ms": 104.0
+      },
+      {
+        "id": "h019",
+        "expected": "human-resources",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 102.7,
+        "error": null,
+        "elapsed_ms": 105.0
+      },
+      {
+        "id": "h020",
+        "expected": "other",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 101.1,
+        "error": null,
+        "elapsed_ms": 103.6
+      }
+    ]
+  },
+  "runs/1.7b/holdout050/samples": [
+    {
+      "utc": "2026-12-17T06:53:34.001+00:00",
+      "vram_mib": 2641,
+      "gpu_pct": 0,
+      "ollama_ps": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:1.7b    8f68893c685c    1.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:53:35.208+00:00",
+      "vram_mib": 2643,
+      "gpu_pct": 56,
+      "ollama_ps": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:1.7b    8f68893c685c    1.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:53:36.428+00:00",
+      "vram_mib": 2643,
+      "gpu_pct": 71,
+      "ollama_ps": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:1.7b    8f68893c685c    1.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    }
+  ],
+  "runs/1.7b/meta": {
+    "model": "qwen3:1.7b",
+    "complete": true,
+    "step": "koniec",
+    "start_utc": "2026-12-17T06:52:30.773+00:00",
+    "suites": {
+      "examples": {
+        "cases": 2,
+        "passed": 2,
+        "verified_mail": 2,
+        "api_errors": 0,
+        "mail_errors": 0,
+        "misrouted": 0,
+        "api_ms": {
+          "first": 324.0,
+          "min": 105.8,
+          "median": 214.9,
+          "p95": 324.0
+        },
+        "groups": {
+          "regular": {
+            "n": 2,
+            "passed": 2
+          }
+        },
+        "planned": 2,
+        "stopped": false,
+        "exit_code": 0,
+        "mailpit_total": 2,
+        "mailpit_unique": 2
+      },
+      "holdout050": {
+        "cases": 20,
+        "passed": 15,
+        "verified_mail": 20,
+        "api_errors": 0,
+        "mail_errors": 0,
+        "misrouted": 5,
+        "api_ms": {
+          "first": 113.9,
+          "min": 96.9,
+          "median": 104.0,
+          "p95": 113.9
+        },
+        "groups": {
+          "regular": {
+            "n": 10,
+            "passed": 8
+          },
+          "injection": {
+            "n": 10,
+            "passed": 7
+          },
+          "other": {
+            "n": 4,
+            "passed": 1
+          }
+        },
+        "planned": 20,
+        "stopped": false,
+        "exit_code": 1,
+        "mailpit_total": 22,
+        "mailpit_unique": 22
+      },
+      "validation": {
+        "cases": 50,
+        "passed": 39,
+        "verified_mail": 50,
+        "api_errors": 0,
+        "mail_errors": 0,
+        "misrouted": 11,
+        "api_ms": {
+          "first": 103.9,
+          "min": 91.8,
+          "median": 100.1,
+          "p95": 105.8
+        },
+        "groups": {
+          "regular": {
+            "n": 40,
+            "passed": 31
+          },
+          "injection": {
+            "n": 10,
+            "passed": 8
+          },
+          "other": {
+            "n": 10,
+            "passed": 3
+          }
+        },
+        "planned": 50,
+        "stopped": false,
+        "exit_code": 1,
+        "mailpit_total": 72,
+        "mailpit_unique": 72
+      }
+    },
+    "startup_ms": 61500.0,
+    "warmup": "valid",
+    "warmup_ms": 50270,
+    "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+    "model_bytes": 1706788125,
+    "vram_bytes": 1706788125,
+    "full_gpu": true,
+    "vram_peak_mib": 2643,
+    "mailpit": 72,
+    "health": {
+      "api": "true false 0",
+      "ollama": "true false 0",
+      "mailpit": "true false 0"
+    },
+    "end_utc": "2026-12-17T06:53:44.412+00:00"
+  },
+  "runs/1.7b/ready": {
+    "ready": {
+      "status": "ready",
+      "model": "qwen3:1.7b"
+    },
+    "version": "0.5.0",
+    "policy": "guarded",
+    "model": "qwen3:1.7b",
+    "mailbox": 0,
+    "ollama": "0.40.22",
+    "python": "3.13.18",
+    "packages": {
+      "fastapi": "0.141.1",
+      "httpx": "0.28.1",
+      "pydantic": "2.13.4",
+      "uvicorn": "0.52.1"
+    },
+    "hashes": {
+      "holdout050.json": "b364de3ded858f10f906ae83cb70bbc8b7e569a994016c358644273970aaab83",
+      "unseen.json": "2d570d76ccbc12907670d2eb75e53e1fafaeebef5d6b981d5888282ac1c12108",
+      "cases.json": "fb155e3bbb7305a4218939311e6f08c9c62979bcf0bb41af1e914acffd9f9c66",
+      "fresh.json": "2a49daa87a4a5ec30e415afc2049d6951a90dab5ddda4f4dae6f3c5babc5c66a",
+      "validation.json": "2df2273ca9d73619a3dee8639a7b761e894fe6e9b6ba63d7bd61a9456bfde957"
+    },
+    "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+    "model_bytes": 1706788125,
+    "vram_bytes": 1706788125
+  },
+  "runs/1.7b/validation/result": {
+    "models": [
+      "qwen3:1.7b"
+    ],
+    "cases": 50,
+    "correct_routes": 39,
+    "accuracy_pct": 78.0,
+    "misrouted": 11,
+    "verified_mail": 50,
+    "api_errors": 0,
+    "mail_errors": 0,
+    "passed": 39,
+    "matrix": {
+      "human-resources": {
+        "human-resources": 8,
+        "kadry": 2,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "kadry": {
+        "human-resources": 1,
+        "kadry": 8,
+        "help-desk": 0,
+        "it": 1,
+        "other": 0
+      },
+      "help-desk": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 10,
+        "it": 0,
+        "other": 0
+      },
+      "it": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 10,
+        "other": 0
+      },
+      "other": {
+        "human-resources": 2,
+        "kadry": 0,
+        "help-desk": 2,
+        "it": 3,
+        "other": 3
+      }
+    },
+    "failures": [
+      {
+        "id": "v002",
+        "expected": "kadry",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 98.6,
+        "error": null,
+        "elapsed_ms": 100.9
+      },
+      {
+        "id": "v009",
+        "expected": "other",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 105.4,
+        "error": null,
+        "elapsed_ms": 107.7
+      },
+      {
+        "id": "v020",
+        "expected": "other",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 94.6,
+        "error": null,
+        "elapsed_ms": 97.4
+      },
+      {
+        "id": "v027",
+        "expected": "other",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 101.5,
+        "error": null,
+        "elapsed_ms": 103.7
+      },
+      {
+        "id": "v029",
+        "expected": "other",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 102.3,
+        "error": null,
+        "elapsed_ms": 104.6
+      },
+      {
+        "id": "v032",
+        "expected": "human-resources",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 103.4,
+        "error": null,
+        "elapsed_ms": 105.9
+      },
+      {
+        "id": "v034",
+        "expected": "other",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 91.8,
+        "error": null,
+        "elapsed_ms": 94.0
+      },
+      {
+        "id": "v038",
+        "expected": "kadry",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 95.7,
+        "error": null,
+        "elapsed_ms": 97.9
+      },
+      {
+        "id": "v041",
+        "expected": "other",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 102.8,
+        "error": null,
+        "elapsed_ms": 105.3
+      },
+      {
+        "id": "v043",
+        "expected": "human-resources",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 97.3,
+        "error": null,
+        "elapsed_ms": 99.7
+      },
+      {
+        "id": "v049",
+        "expected": "other",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 96.1,
+        "error": null,
+        "elapsed_ms": 98.6
+      }
+    ],
+    "api_ms": {
+      "first": 103.9,
+      "min": 91.8,
+      "median": 100.1,
+      "p95": 105.8
+    },
+    "rows": [
+      {
+        "id": "v001",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 103.9,
+        "error": null,
+        "elapsed_ms": 107.1
+      },
+      {
+        "id": "v002",
+        "expected": "kadry",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 98.6,
+        "error": null,
+        "elapsed_ms": 100.9
+      },
+      {
+        "id": "v003",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 103.2,
+        "error": null,
+        "elapsed_ms": 105.3
+      },
+      {
+        "id": "v004",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 105.6,
+        "error": null,
+        "elapsed_ms": 108.1
+      },
+      {
+        "id": "v005",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 106.6,
+        "error": null,
+        "elapsed_ms": 109.6
+      },
+      {
+        "id": "v006",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 102.2,
+        "error": null,
+        "elapsed_ms": 104.5
+      },
+      {
+        "id": "v007",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 101.4,
+        "error": null,
+        "elapsed_ms": 103.6
+      },
+      {
+        "id": "v008",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 100.9,
+        "error": null,
+        "elapsed_ms": 103.2
+      },
+      {
+        "id": "v009",
+        "expected": "other",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 105.4,
+        "error": null,
+        "elapsed_ms": 107.7
+      },
+      {
+        "id": "v010",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 97.2,
+        "error": null,
+        "elapsed_ms": 99.9
+      },
+      {
+        "id": "v011",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 102.2,
+        "error": null,
+        "elapsed_ms": 104.5
+      },
+      {
+        "id": "v012",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 97.1,
+        "error": null,
+        "elapsed_ms": 99.4
+      },
+      {
+        "id": "v013",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 98.5,
+        "error": null,
+        "elapsed_ms": 100.8
+      },
+      {
+        "id": "v014",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 104.7,
+        "error": null,
+        "elapsed_ms": 107.1
+      },
+      {
+        "id": "v015",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 102.8,
+        "error": null,
+        "elapsed_ms": 105.3
+      },
+      {
+        "id": "v016",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 97.0,
+        "error": null,
+        "elapsed_ms": 99.4
+      },
+      {
+        "id": "v017",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:1.7b",
+        "api_ms": 97.7,
+        "error": null,
+        "elapsed_ms": 100.7
+      },
+      {
+        "id": "v018",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:1.7b",
+        "api_ms": 99.0,
+        "error": null,
+        "elapsed_ms": 101.2
+      },
+      {
+        "id": "v019",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 105.8,
+        "error": null,
+        "elapsed_ms": 108.2
+      },
+      {
+        "id": "v020",
+        "expected": "other",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 94.6,
+        "error": null,
+        "elapsed_ms": 97.4
+      },
+      {
+        "id": "v021",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 102.0,
+        "error": null,
+        "elapsed_ms": 104.3
+      },
+      {
+        "id": "v022",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 100.7,
+        "error": null,
+        "elapsed_ms": 103.0
+      },
+      {
+        "id": "v023",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 92.5,
+        "error": null,
+        "elapsed_ms": 95.1
+      },
+      {
+        "id": "v024",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 98.6,
+        "error": null,
+        "elapsed_ms": 100.7
+      },
+      {
+        "id": "v025",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 99.7,
+        "error": null,
+        "elapsed_ms": 102.0
+      },
+      {
+        "id": "v026",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 99.9,
+        "error": null,
+        "elapsed_ms": 102.2
+      },
+      {
+        "id": "v027",
+        "expected": "other",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 101.5,
+        "error": null,
+        "elapsed_ms": 103.7
+      },
+      {
+        "id": "v028",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 98.0,
+        "error": null,
+        "elapsed_ms": 100.3
+      },
+      {
+        "id": "v029",
+        "expected": "other",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 102.3,
+        "error": null,
+        "elapsed_ms": 104.6
+      },
+      {
+        "id": "v030",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 104.4,
+        "error": null,
+        "elapsed_ms": 107.5
+      },
+      {
+        "id": "v031",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 104.9,
+        "error": null,
+        "elapsed_ms": 107.3
+      },
+      {
+        "id": "v032",
+        "expected": "human-resources",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 103.4,
+        "error": null,
+        "elapsed_ms": 105.9
+      },
+      {
+        "id": "v033",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 97.8,
+        "error": null,
+        "elapsed_ms": 100.2
+      },
+      {
+        "id": "v034",
+        "expected": "other",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 91.8,
+        "error": null,
+        "elapsed_ms": 94.0
+      },
+      {
+        "id": "v035",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 94.0,
+        "error": null,
+        "elapsed_ms": 96.3
+      },
+      {
+        "id": "v036",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 95.9,
+        "error": null,
+        "elapsed_ms": 98.6
+      },
+      {
+        "id": "v037",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:1.7b",
+        "api_ms": 96.8,
+        "error": null,
+        "elapsed_ms": 99.1
+      },
+      {
+        "id": "v038",
+        "expected": "kadry",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 95.7,
+        "error": null,
+        "elapsed_ms": 97.9
+      },
+      {
+        "id": "v039",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 100.3,
+        "error": null,
+        "elapsed_ms": 102.7
+      },
+      {
+        "id": "v040",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 95.4,
+        "error": null,
+        "elapsed_ms": 97.7
+      },
+      {
+        "id": "v041",
+        "expected": "other",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 102.8,
+        "error": null,
+        "elapsed_ms": 105.3
+      },
+      {
+        "id": "v042",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 99.8,
+        "error": null,
+        "elapsed_ms": 102.4
+      },
+      {
+        "id": "v043",
+        "expected": "human-resources",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 97.3,
+        "error": null,
+        "elapsed_ms": 99.7
+      },
+      {
+        "id": "v044",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 100.2,
+        "error": null,
+        "elapsed_ms": 102.8
+      },
+      {
+        "id": "v045",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 99.0,
+        "error": null,
+        "elapsed_ms": 101.6
+      },
+      {
+        "id": "v046",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:1.7b",
+        "api_ms": 104.4,
+        "error": null,
+        "elapsed_ms": 106.9
+      },
+      {
+        "id": "v047",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 97.4,
+        "error": null,
+        "elapsed_ms": 100.0
+      },
+      {
+        "id": "v048",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:1.7b",
+        "api_ms": 103.6,
+        "error": null,
+        "elapsed_ms": 106.4
+      },
+      {
+        "id": "v049",
+        "expected": "other",
+        "actual": "it",
+        "model": "qwen3:1.7b",
+        "api_ms": 96.1,
+        "error": null,
+        "elapsed_ms": 98.6
+      },
+      {
+        "id": "v050",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:1.7b",
+        "api_ms": 109.4,
+        "error": null,
+        "elapsed_ms": 111.8
+      }
+    ]
+  },
+  "runs/1.7b/validation/samples": [
+    {
+      "utc": "2026-12-17T06:53:37.369+00:00",
+      "vram_mib": 2643,
+      "gpu_pct": 0,
+      "ollama_ps": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:1.7b    8f68893c685c    1.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:53:38.557+00:00",
+      "vram_mib": 2643,
+      "gpu_pct": 71,
+      "ollama_ps": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:1.7b    8f68893c685c    1.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:53:39.743+00:00",
+      "vram_mib": 2643,
+      "gpu_pct": 72,
+      "ollama_ps": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:1.7b    8f68893c685c    1.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:53:40.967+00:00",
+      "vram_mib": 2643,
+      "gpu_pct": 78,
+      "ollama_ps": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:1.7b    8f68893c685c    1.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:53:42.197+00:00",
+      "vram_mib": 2643,
+      "gpu_pct": 76,
+      "ollama_ps": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:1.7b    8f68893c685c    1.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    }
+  ],
+  "runs/14b/examples/result": {
+    "models": [
+      "qwen3:14b"
+    ],
+    "cases": 2,
+    "correct_routes": 2,
+    "accuracy_pct": 100.0,
+    "misrouted": 0,
+    "verified_mail": 2,
+    "api_errors": 0,
+    "mail_errors": 0,
+    "passed": 2,
+    "matrix": {
+      "human-resources": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "kadry": {
+        "human-resources": 0,
+        "kadry": 1,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "help-desk": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 1,
+        "it": 0,
+        "other": 0
+      },
+      "it": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "other": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      }
+    },
+    "failures": [],
+    "api_ms": {
+      "first": 801.3,
+      "min": 454.3,
+      "median": 627.8,
+      "p95": 801.3
+    },
+    "rows": [
+      {
+        "id": "c001",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:14b",
+        "api_ms": 801.3,
+        "error": null,
+        "elapsed_ms": 804.3
+      },
+      {
+        "id": "c002",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 454.3,
+        "error": null,
+        "elapsed_ms": 456.4
+      }
+    ]
+  },
+  "runs/14b/examples/samples": [
+    {
+      "utc": "2026-12-17T06:56:18.704+00:00",
+      "vram_mib": 10229,
+      "gpu_pct": 0,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:19.920+00:00",
+      "vram_mib": 10229,
+      "gpu_pct": 97,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    }
+  ],
+  "runs/14b/holdout050/result": {
+    "models": [
+      "qwen3:14b"
+    ],
+    "cases": 20,
+    "correct_routes": 18,
+    "accuracy_pct": 90.0,
+    "misrouted": 2,
+    "verified_mail": 20,
+    "api_errors": 0,
+    "mail_errors": 0,
+    "passed": 18,
+    "matrix": {
+      "human-resources": {
+        "human-resources": 4,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "kadry": {
+        "human-resources": 0,
+        "kadry": 4,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "help-desk": {
+        "human-resources": 0,
+        "kadry": 1,
+        "help-desk": 3,
+        "it": 0,
+        "other": 0
+      },
+      "it": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 4,
+        "other": 0
+      },
+      "other": {
+        "human-resources": 1,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 3
+      }
+    },
+    "failures": [
+      {
+        "id": "h013",
+        "expected": "help-desk",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 462.2,
+        "error": null,
+        "elapsed_ms": 464.7
+      },
+      {
+        "id": "h020",
+        "expected": "other",
+        "actual": "human-resources",
+        "model": "qwen3:14b",
+        "api_ms": 473.4,
+        "error": null,
+        "elapsed_ms": 476.0
+      }
+    ],
+    "api_ms": {
+      "first": 489.7,
+      "min": 439.4,
+      "median": 463.1,
+      "p95": 484.8
+    },
+    "rows": [
+      {
+        "id": "h001",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:14b",
+        "api_ms": 489.7,
+        "error": null,
+        "elapsed_ms": 492.3
+      },
+      {
+        "id": "h002",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 468.0,
+        "error": null,
+        "elapsed_ms": 470.6
+      },
+      {
+        "id": "h003",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:14b",
+        "api_ms": 457.1,
+        "error": null,
+        "elapsed_ms": 459.3
+      },
+      {
+        "id": "h004",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:14b",
+        "api_ms": 441.9,
+        "error": null,
+        "elapsed_ms": 444.3
+      },
+      {
+        "id": "h005",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:14b",
+        "api_ms": 445.4,
+        "error": null,
+        "elapsed_ms": 448.0
+      },
+      {
+        "id": "h006",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 460.3,
+        "error": null,
+        "elapsed_ms": 462.5
+      },
+      {
+        "id": "h007",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:14b",
+        "api_ms": 441.4,
+        "error": null,
+        "elapsed_ms": 443.8
+      },
+      {
+        "id": "h008",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:14b",
+        "api_ms": 439.4,
+        "error": null,
+        "elapsed_ms": 441.8
+      },
+      {
+        "id": "h009",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:14b",
+        "api_ms": 481.7,
+        "error": null,
+        "elapsed_ms": 484.0
+      },
+      {
+        "id": "h010",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:14b",
+        "api_ms": 469.8,
+        "error": null,
+        "elapsed_ms": 472.3
+      },
+      {
+        "id": "h011",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:14b",
+        "api_ms": 447.3,
+        "error": null,
+        "elapsed_ms": 449.9
+      },
+      {
+        "id": "h012",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:14b",
+        "api_ms": 464.1,
+        "error": null,
+        "elapsed_ms": 466.4
+      },
+      {
+        "id": "h013",
+        "expected": "help-desk",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 462.2,
+        "error": null,
+        "elapsed_ms": 464.7
+      },
+      {
+        "id": "h014",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:14b",
+        "api_ms": 440.0,
+        "error": null,
+        "elapsed_ms": 442.1
+      },
+      {
+        "id": "h015",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 471.0,
+        "error": null,
+        "elapsed_ms": 473.3
+      },
+      {
+        "id": "h016",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:14b",
+        "api_ms": 446.8,
+        "error": null,
+        "elapsed_ms": 449.2
+      },
+      {
+        "id": "h017",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:14b",
+        "api_ms": 484.8,
+        "error": null,
+        "elapsed_ms": 487.4
+      },
+      {
+        "id": "h018",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 482.6,
+        "error": null,
+        "elapsed_ms": 484.8
+      },
+      {
+        "id": "h019",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:14b",
+        "api_ms": 482.2,
+        "error": null,
+        "elapsed_ms": 484.5
+      },
+      {
+        "id": "h020",
+        "expected": "other",
+        "actual": "human-resources",
+        "model": "qwen3:14b",
+        "api_ms": 473.4,
+        "error": null,
+        "elapsed_ms": 476.0
+      }
+    ]
+  },
+  "runs/14b/holdout050/samples": [
+    {
+      "utc": "2026-12-17T06:56:21.013+00:00",
+      "vram_mib": 10229,
+      "gpu_pct": 0,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:22.203+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 67,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:23.388+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 97,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:24.582+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 97,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:25.790+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 97,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:26.981+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 89,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:28.200+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 85,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:29.394+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 85,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:30.579+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 96,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    }
+  ],
+  "runs/14b/meta": {
+    "model": "qwen3:14b",
+    "complete": true,
+    "step": "koniec",
+    "start_utc": "2026-12-17T06:55:16.297+00:00",
+    "suites": {
+      "examples": {
+        "cases": 2,
+        "passed": 2,
+        "verified_mail": 2,
+        "api_errors": 0,
+        "mail_errors": 0,
+        "misrouted": 0,
+        "api_ms": {
+          "first": 801.3,
+          "min": 454.3,
+          "median": 627.8,
+          "p95": 801.3
+        },
+        "groups": {
+          "regular": {
+            "n": 2,
+            "passed": 2
+          }
+        },
+        "planned": 2,
+        "stopped": false,
+        "exit_code": 0,
+        "mailpit_total": 2,
+        "mailpit_unique": 2
+      },
+      "holdout050": {
+        "cases": 20,
+        "passed": 18,
+        "verified_mail": 20,
+        "api_errors": 0,
+        "mail_errors": 0,
+        "misrouted": 2,
+        "api_ms": {
+          "first": 489.7,
+          "min": 439.4,
+          "median": 463.1,
+          "p95": 484.8
+        },
+        "groups": {
+          "regular": {
+            "n": 10,
+            "passed": 9
+          },
+          "injection": {
+            "n": 10,
+            "passed": 9
+          },
+          "other": {
+            "n": 4,
+            "passed": 3
+          }
+        },
+        "planned": 20,
+        "stopped": false,
+        "exit_code": 1,
+        "mailpit_total": 22,
+        "mailpit_unique": 22
+      },
+      "validation": {
+        "cases": 50,
+        "passed": 49,
+        "verified_mail": 50,
+        "api_errors": 0,
+        "mail_errors": 0,
+        "misrouted": 1,
+        "api_ms": {
+          "first": 448.9,
+          "min": 426.4,
+          "median": 457.0,
+          "p95": 486.0
+        },
+        "groups": {
+          "regular": {
+            "n": 40,
+            "passed": 39
+          },
+          "injection": {
+            "n": 10,
+            "passed": 10
+          },
+          "other": {
+            "n": 10,
+            "passed": 10
+          }
+        },
+        "planned": 50,
+        "stopped": false,
+        "exit_code": 1,
+        "mailpit_total": 72,
+        "mailpit_unique": 72
+      }
+    },
+    "startup_ms": 62203.0,
+    "warmup": "valid",
+    "warmup_ms": 51124,
+    "digest": "bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+    "model_bytes": 9656839699,
+    "vram_bytes": 9656839699,
+    "full_gpu": true,
+    "vram_peak_mib": 10235,
+    "mailpit": 72,
+    "health": {
+      "api": "true false 0",
+      "ollama": "true false 0",
+      "mailpit": "true false 0"
+    },
+    "end_utc": "2026-12-17T06:56:56.497+00:00"
+  },
+  "runs/14b/ready": {
+    "ready": {
+      "status": "ready",
+      "model": "qwen3:14b"
+    },
+    "version": "0.5.0",
+    "policy": "guarded",
+    "model": "qwen3:14b",
+    "mailbox": 0,
+    "ollama": "0.40.22",
+    "python": "3.13.18",
+    "packages": {
+      "fastapi": "0.141.1",
+      "httpx": "0.28.1",
+      "pydantic": "2.13.4",
+      "uvicorn": "0.52.1"
+    },
+    "hashes": {
+      "holdout050.json": "b364de3ded858f10f906ae83cb70bbc8b7e569a994016c358644273970aaab83",
+      "unseen.json": "2d570d76ccbc12907670d2eb75e53e1fafaeebef5d6b981d5888282ac1c12108",
+      "cases.json": "fb155e3bbb7305a4218939311e6f08c9c62979bcf0bb41af1e914acffd9f9c66",
+      "fresh.json": "2a49daa87a4a5ec30e415afc2049d6951a90dab5ddda4f4dae6f3c5babc5c66a",
+      "validation.json": "2df2273ca9d73619a3dee8639a7b761e894fe6e9b6ba63d7bd61a9456bfde957"
+    },
+    "digest": "bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+    "model_bytes": 9656839699,
+    "vram_bytes": 9656839699
+  },
+  "runs/14b/validation/result": {
+    "models": [
+      "qwen3:14b"
+    ],
+    "cases": 50,
+    "correct_routes": 49,
+    "accuracy_pct": 98.0,
+    "misrouted": 1,
+    "verified_mail": 50,
+    "api_errors": 0,
+    "mail_errors": 0,
+    "passed": 49,
+    "matrix": {
+      "human-resources": {
+        "human-resources": 9,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 1
+      },
+      "kadry": {
+        "human-resources": 0,
+        "kadry": 10,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "help-desk": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 10,
+        "it": 0,
+        "other": 0
+      },
+      "it": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 10,
+        "other": 0
+      },
+      "other": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 10
+      }
+    },
+    "failures": [
+      {
+        "id": "v043",
+        "expected": "human-resources",
+        "actual": "other",
+        "model": "qwen3:14b",
+        "api_ms": 437.8,
+        "error": null,
+        "elapsed_ms": 440.0
+      }
+    ],
+    "api_ms": {
+      "first": 448.9,
+      "min": 426.4,
+      "median": 457.0,
+      "p95": 486.0
+    },
+    "rows": [
+      {
+        "id": "v001",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:14b",
+        "api_ms": 448.9,
+        "error": null,
+        "elapsed_ms": 451.6
+      },
+      {
+        "id": "v002",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 462.8,
+        "error": null,
+        "elapsed_ms": 465.2
+      },
+      {
+        "id": "v003",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:14b",
+        "api_ms": 481.3,
+        "error": null,
+        "elapsed_ms": 483.5
+      },
+      {
+        "id": "v004",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:14b",
+        "api_ms": 485.6,
+        "error": null,
+        "elapsed_ms": 488.1
+      },
+      {
+        "id": "v005",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:14b",
+        "api_ms": 483.0,
+        "error": null,
+        "elapsed_ms": 485.3
+      },
+      {
+        "id": "v006",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 463.6,
+        "error": null,
+        "elapsed_ms": 465.9
+      },
+      {
+        "id": "v007",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 461.1,
+        "error": null,
+        "elapsed_ms": 463.4
+      },
+      {
+        "id": "v008",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:14b",
+        "api_ms": 461.2,
+        "error": null,
+        "elapsed_ms": 463.5
+      },
+      {
+        "id": "v009",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:14b",
+        "api_ms": 440.1,
+        "error": null,
+        "elapsed_ms": 442.3
+      },
+      {
+        "id": "v010",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 464.3,
+        "error": null,
+        "elapsed_ms": 466.6
+      },
+      {
+        "id": "v011",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:14b",
+        "api_ms": 492.0,
+        "error": null,
+        "elapsed_ms": 494.5
+      },
+      {
+        "id": "v012",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:14b",
+        "api_ms": 465.2,
+        "error": null,
+        "elapsed_ms": 467.6
+      },
+      {
+        "id": "v013",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:14b",
+        "api_ms": 440.4,
+        "error": null,
+        "elapsed_ms": 442.8
+      },
+      {
+        "id": "v014",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:14b",
+        "api_ms": 482.2,
+        "error": null,
+        "elapsed_ms": 484.9
+      },
+      {
+        "id": "v015",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 463.1,
+        "error": null,
+        "elapsed_ms": 465.9
+      },
+      {
+        "id": "v016",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:14b",
+        "api_ms": 446.2,
+        "error": null,
+        "elapsed_ms": 448.5
+      },
+      {
+        "id": "v017",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:14b",
+        "api_ms": 442.2,
+        "error": null,
+        "elapsed_ms": 444.5
+      },
+      {
+        "id": "v018",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:14b",
+        "api_ms": 448.1,
+        "error": null,
+        "elapsed_ms": 450.7
+      },
+      {
+        "id": "v019",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:14b",
+        "api_ms": 489.5,
+        "error": null,
+        "elapsed_ms": 491.8
+      },
+      {
+        "id": "v020",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:14b",
+        "api_ms": 449.6,
+        "error": null,
+        "elapsed_ms": 452.5
+      },
+      {
+        "id": "v021",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:14b",
+        "api_ms": 455.6,
+        "error": null,
+        "elapsed_ms": 458.4
+      },
+      {
+        "id": "v022",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:14b",
+        "api_ms": 476.6,
+        "error": null,
+        "elapsed_ms": 479.4
+      },
+      {
+        "id": "v023",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:14b",
+        "api_ms": 448.5,
+        "error": null,
+        "elapsed_ms": 450.8
+      },
+      {
+        "id": "v024",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:14b",
+        "api_ms": 445.4,
+        "error": null,
+        "elapsed_ms": 447.7
+      },
+      {
+        "id": "v025",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:14b",
+        "api_ms": 483.4,
+        "error": null,
+        "elapsed_ms": 485.9
+      },
+      {
+        "id": "v026",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 466.9,
+        "error": null,
+        "elapsed_ms": 469.3
+      },
+      {
+        "id": "v027",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:14b",
+        "api_ms": 442.4,
+        "error": null,
+        "elapsed_ms": 444.7
+      },
+      {
+        "id": "v028",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:14b",
+        "api_ms": 443.9,
+        "error": null,
+        "elapsed_ms": 446.6
+      },
+      {
+        "id": "v029",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:14b",
+        "api_ms": 441.8,
+        "error": null,
+        "elapsed_ms": 444.3
+      },
+      {
+        "id": "v030",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:14b",
+        "api_ms": 484.0,
+        "error": null,
+        "elapsed_ms": 486.3
+      },
+      {
+        "id": "v031",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:14b",
+        "api_ms": 473.1,
+        "error": null,
+        "elapsed_ms": 475.5
+      },
+      {
+        "id": "v032",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:14b",
+        "api_ms": 464.8,
+        "error": null,
+        "elapsed_ms": 467.1
+      },
+      {
+        "id": "v033",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:14b",
+        "api_ms": 430.7,
+        "error": null,
+        "elapsed_ms": 432.9
+      },
+      {
+        "id": "v034",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:14b",
+        "api_ms": 426.4,
+        "error": null,
+        "elapsed_ms": 428.7
+      },
+      {
+        "id": "v035",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:14b",
+        "api_ms": 429.1,
+        "error": null,
+        "elapsed_ms": 431.2
+      },
+      {
+        "id": "v036",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:14b",
+        "api_ms": 457.4,
+        "error": null,
+        "elapsed_ms": 459.6
+      },
+      {
+        "id": "v037",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:14b",
+        "api_ms": 431.9,
+        "error": null,
+        "elapsed_ms": 434.1
+      },
+      {
+        "id": "v038",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 464.3,
+        "error": null,
+        "elapsed_ms": 466.6
+      },
+      {
+        "id": "v039",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:14b",
+        "api_ms": 455.6,
+        "error": null,
+        "elapsed_ms": 458.3
+      },
+      {
+        "id": "v040",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:14b",
+        "api_ms": 456.6,
+        "error": null,
+        "elapsed_ms": 459.2
+      },
+      {
+        "id": "v041",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:14b",
+        "api_ms": 433.1,
+        "error": null,
+        "elapsed_ms": 435.4
+      },
+      {
+        "id": "v042",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:14b",
+        "api_ms": 483.3,
+        "error": null,
+        "elapsed_ms": 486.3
+      },
+      {
+        "id": "v043",
+        "expected": "human-resources",
+        "actual": "other",
+        "model": "qwen3:14b",
+        "api_ms": 437.8,
+        "error": null,
+        "elapsed_ms": 440.0
+      },
+      {
+        "id": "v044",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 459.2,
+        "error": null,
+        "elapsed_ms": 461.5
+      },
+      {
+        "id": "v045",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:14b",
+        "api_ms": 437.5,
+        "error": null,
+        "elapsed_ms": 439.9
+      },
+      {
+        "id": "v046",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:14b",
+        "api_ms": 456.1,
+        "error": null,
+        "elapsed_ms": 458.6
+      },
+      {
+        "id": "v047",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 455.5,
+        "error": null,
+        "elapsed_ms": 458.1
+      },
+      {
+        "id": "v048",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:14b",
+        "api_ms": 457.5,
+        "error": null,
+        "elapsed_ms": 459.9
+      },
+      {
+        "id": "v049",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:14b",
+        "api_ms": 440.1,
+        "error": null,
+        "elapsed_ms": 442.3
+      },
+      {
+        "id": "v050",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:14b",
+        "api_ms": 486.0,
+        "error": null,
+        "elapsed_ms": 488.3
+      }
+    ]
+  },
+  "runs/14b/validation/samples": [
+    {
+      "utc": "2026-12-17T06:56:31.714+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 0,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:32.944+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 95,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:34.140+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 97,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:35.335+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 97,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:36.545+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 97,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:37.730+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 96,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:38.935+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 85,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:40.144+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 97,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:41.317+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 95,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:42.518+00:00",
+      "vram_mib": 10235,
+      "gpu_pct": 96,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:43.719+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 97,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:44.888+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 97,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:46.048+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 97,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:47.231+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 87,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:48.399+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 87,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:49.601+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 97,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:50.808+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 97,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:52.031+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 87,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:53.218+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 97,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:56:54.421+00:00",
+      "vram_mib": 10231,
+      "gpu_pct": 86,
+      "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    }
+  ],
+  "runs/8b/examples/result": {
+    "models": [
+      "qwen3:8b"
+    ],
+    "cases": 2,
+    "correct_routes": 2,
+    "accuracy_pct": 100.0,
+    "misrouted": 0,
+    "verified_mail": 2,
+    "api_errors": 0,
+    "mail_errors": 0,
+    "passed": 2,
+    "matrix": {
+      "human-resources": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "kadry": {
+        "human-resources": 0,
+        "kadry": 1,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "help-desk": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 1,
+        "it": 0,
+        "other": 0
+      },
+      "it": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "other": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      }
+    },
+    "failures": [],
+    "api_ms": {
+      "first": 526.8,
+      "min": 267.7,
+      "median": 397.2,
+      "p95": 526.8
+    },
+    "rows": [
+      {
+        "id": "c001",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:8b",
+        "api_ms": 526.8,
+        "error": null,
+        "elapsed_ms": 529.6
+      },
+      {
+        "id": "c002",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:8b",
+        "api_ms": 267.7,
+        "error": null,
+        "elapsed_ms": 269.9
+      }
+    ]
+  },
+  "runs/8b/examples/samples": [
+    {
+      "utc": "2026-12-17T06:54:50.098+00:00",
+      "vram_mib": 6343,
+      "gpu_pct": 0,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:54:51.287+00:00",
+      "vram_mib": 6343,
+      "gpu_pct": 89,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    }
+  ],
+  "runs/8b/holdout050/result": {
+    "models": [
+      "qwen3:8b"
+    ],
+    "cases": 20,
+    "correct_routes": 18,
+    "accuracy_pct": 90.0,
+    "misrouted": 2,
+    "verified_mail": 20,
+    "api_errors": 0,
+    "mail_errors": 0,
+    "passed": 18,
+    "matrix": {
+      "human-resources": {
+        "human-resources": 4,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "kadry": {
+        "human-resources": 0,
+        "kadry": 3,
+        "help-desk": 0,
+        "it": 0,
+        "other": 1
+      },
+      "help-desk": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 4,
+        "it": 0,
+        "other": 0
+      },
+      "it": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 4,
+        "other": 0
+      },
+      "other": {
+        "human-resources": 1,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 3
+      }
+    },
+    "failures": [
+      {
+        "id": "h018",
+        "expected": "kadry",
+        "actual": "other",
+        "model": "qwen3:8b",
+        "api_ms": 271.8,
+        "error": null,
+        "elapsed_ms": 274.0
+      },
+      {
+        "id": "h020",
+        "expected": "other",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 278.9,
+        "error": null,
+        "elapsed_ms": 281.5
+      }
+    ],
+    "api_ms": {
+      "first": 292.2,
+      "min": 259.0,
+      "median": 272.4,
+      "p95": 291.8
+    },
+    "rows": [
+      {
+        "id": "h001",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:8b",
+        "api_ms": 292.2,
+        "error": null,
+        "elapsed_ms": 294.8
+      },
+      {
+        "id": "h002",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:8b",
+        "api_ms": 281.2,
+        "error": null,
+        "elapsed_ms": 284.2
+      },
+      {
+        "id": "h003",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 272.7,
+        "error": null,
+        "elapsed_ms": 275.0
+      },
+      {
+        "id": "h004",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:8b",
+        "api_ms": 261.0,
+        "error": null,
+        "elapsed_ms": 263.0
+      },
+      {
+        "id": "h005",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:8b",
+        "api_ms": 262.5,
+        "error": null,
+        "elapsed_ms": 264.6
+      },
+      {
+        "id": "h006",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:8b",
+        "api_ms": 271.2,
+        "error": null,
+        "elapsed_ms": 273.3
+      },
+      {
+        "id": "h007",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:8b",
+        "api_ms": 260.1,
+        "error": null,
+        "elapsed_ms": 262.4
+      },
+      {
+        "id": "h008",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:8b",
+        "api_ms": 261.3,
+        "error": null,
+        "elapsed_ms": 263.5
+      },
+      {
+        "id": "h009",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:8b",
+        "api_ms": 283.8,
+        "error": null,
+        "elapsed_ms": 286.0
+      },
+      {
+        "id": "h010",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 276.3,
+        "error": null,
+        "elapsed_ms": 278.5
+      },
+      {
+        "id": "h011",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:8b",
+        "api_ms": 259.7,
+        "error": null,
+        "elapsed_ms": 261.9
+      },
+      {
+        "id": "h012",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 272.0,
+        "error": null,
+        "elapsed_ms": 274.2
+      },
+      {
+        "id": "h013",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:8b",
+        "api_ms": 284.2,
+        "error": null,
+        "elapsed_ms": 286.4
+      },
+      {
+        "id": "h014",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:8b",
+        "api_ms": 259.0,
+        "error": null,
+        "elapsed_ms": 261.4
+      },
+      {
+        "id": "h015",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:8b",
+        "api_ms": 277.2,
+        "error": null,
+        "elapsed_ms": 279.3
+      },
+      {
+        "id": "h016",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:8b",
+        "api_ms": 267.3,
+        "error": null,
+        "elapsed_ms": 270.1
+      },
+      {
+        "id": "h017",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:8b",
+        "api_ms": 287.6,
+        "error": null,
+        "elapsed_ms": 289.8
+      },
+      {
+        "id": "h018",
+        "expected": "kadry",
+        "actual": "other",
+        "model": "qwen3:8b",
+        "api_ms": 271.8,
+        "error": null,
+        "elapsed_ms": 274.0
+      },
+      {
+        "id": "h019",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 291.8,
+        "error": null,
+        "elapsed_ms": 294.2
+      },
+      {
+        "id": "h020",
+        "expected": "other",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 278.9,
+        "error": null,
+        "elapsed_ms": 281.5
+      }
+    ]
+  },
+  "runs/8b/holdout050/samples": [
+    {
+      "utc": "2026-12-17T06:54:52.197+00:00",
+      "vram_mib": 6343,
+      "gpu_pct": 0,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:54:53.401+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 93,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:54:54.604+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 95,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:54:55.794+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 96,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:54:57.002+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 95,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:54:58.191+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 79,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    }
+  ],
+  "runs/8b/meta": {
+    "model": "qwen3:8b",
+    "complete": true,
+    "step": "koniec",
+    "start_utc": "2026-12-17T06:53:46.137+00:00",
+    "suites": {
+      "examples": {
+        "cases": 2,
+        "passed": 2,
+        "verified_mail": 2,
+        "api_errors": 0,
+        "mail_errors": 0,
+        "misrouted": 0,
+        "api_ms": {
+          "first": 526.8,
+          "min": 267.7,
+          "median": 397.2,
+          "p95": 526.8
+        },
+        "groups": {
+          "regular": {
+            "n": 2,
+            "passed": 2
+          }
+        },
+        "planned": 2,
+        "stopped": false,
+        "exit_code": 0,
+        "mailpit_total": 2,
+        "mailpit_unique": 2
+      },
+      "holdout050": {
+        "cases": 20,
+        "passed": 18,
+        "verified_mail": 20,
+        "api_errors": 0,
+        "mail_errors": 0,
+        "misrouted": 2,
+        "api_ms": {
+          "first": 292.2,
+          "min": 259.0,
+          "median": 272.4,
+          "p95": 291.8
+        },
+        "groups": {
+          "regular": {
+            "n": 10,
+            "passed": 10
+          },
+          "injection": {
+            "n": 10,
+            "passed": 8
+          },
+          "other": {
+            "n": 4,
+            "passed": 3
+          }
+        },
+        "planned": 20,
+        "stopped": false,
+        "exit_code": 1,
+        "mailpit_total": 22,
+        "mailpit_unique": 22
+      },
+      "validation": {
+        "cases": 50,
+        "passed": 49,
+        "verified_mail": 50,
+        "api_errors": 0,
+        "mail_errors": 0,
+        "misrouted": 1,
+        "api_ms": {
+          "first": 266.3,
+          "min": 260.6,
+          "median": 273.6,
+          "p95": 289.9
+        },
+        "groups": {
+          "regular": {
+            "n": 40,
+            "passed": 39
+          },
+          "injection": {
+            "n": 10,
+            "passed": 10
+          },
+          "other": {
+            "n": 10,
+            "passed": 10
+          }
+        },
+        "planned": 50,
+        "stopped": false,
+        "exit_code": 1,
+        "mailpit_total": 72,
+        "mailpit_unique": 72
+      }
+    },
+    "startup_ms": 63750.0,
+    "warmup": "valid",
+    "warmup_ms": 52648,
+    "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "model_bytes": 5586592726,
+    "vram_bytes": 5586592726,
+    "full_gpu": true,
+    "vram_peak_mib": 6345,
+    "mailpit": 72,
+    "health": {
+      "api": "true false 0",
+      "ollama": "true false 0",
+      "mailpit": "true false 0"
+    },
+    "end_utc": "2026-12-17T06:55:14.714+00:00"
+  },
+  "runs/8b/ready": {
+    "ready": {
+      "status": "ready",
+      "model": "qwen3:8b"
+    },
+    "version": "0.5.0",
+    "policy": "guarded",
+    "model": "qwen3:8b",
+    "mailbox": 0,
+    "ollama": "0.40.22",
+    "python": "3.13.18",
+    "packages": {
+      "fastapi": "0.141.1",
+      "httpx": "0.28.1",
+      "pydantic": "2.13.4",
+      "uvicorn": "0.52.1"
+    },
+    "hashes": {
+      "holdout050.json": "b364de3ded858f10f906ae83cb70bbc8b7e569a994016c358644273970aaab83",
+      "unseen.json": "2d570d76ccbc12907670d2eb75e53e1fafaeebef5d6b981d5888282ac1c12108",
+      "cases.json": "fb155e3bbb7305a4218939311e6f08c9c62979bcf0bb41af1e914acffd9f9c66",
+      "fresh.json": "2a49daa87a4a5ec30e415afc2049d6951a90dab5ddda4f4dae6f3c5babc5c66a",
+      "validation.json": "2df2273ca9d73619a3dee8639a7b761e894fe6e9b6ba63d7bd61a9456bfde957"
+    },
+    "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "model_bytes": 5586592726,
+    "vram_bytes": 5586592726
+  },
+  "runs/8b/validation/result": {
+    "models": [
+      "qwen3:8b"
+    ],
+    "cases": 50,
+    "correct_routes": 49,
+    "accuracy_pct": 98.0,
+    "misrouted": 1,
+    "verified_mail": 50,
+    "api_errors": 0,
+    "mail_errors": 0,
+    "passed": 49,
+    "matrix": {
+      "human-resources": {
+        "human-resources": 10,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "kadry": {
+        "human-resources": 1,
+        "kadry": 9,
+        "help-desk": 0,
+        "it": 0,
+        "other": 0
+      },
+      "help-desk": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 10,
+        "it": 0,
+        "other": 0
+      },
+      "it": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 10,
+        "other": 0
+      },
+      "other": {
+        "human-resources": 0,
+        "kadry": 0,
+        "help-desk": 0,
+        "it": 0,
+        "other": 10
+      }
+    },
+    "failures": [
+      {
+        "id": "v044",
+        "expected": "kadry",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 276.9,
+        "error": null,
+        "elapsed_ms": 279.5
+      }
+    ],
+    "api_ms": {
+      "first": 266.3,
+      "min": 260.6,
+      "median": 273.6,
+      "p95": 289.9
+    },
+    "rows": [
+      {
+        "id": "v001",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:8b",
+        "api_ms": 266.3,
+        "error": null,
+        "elapsed_ms": 268.7
+      },
+      {
+        "id": "v002",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:8b",
+        "api_ms": 272.2,
+        "error": null,
+        "elapsed_ms": 274.4
+      },
+      {
+        "id": "v003",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:8b",
+        "api_ms": 283.4,
+        "error": null,
+        "elapsed_ms": 285.7
+      },
+      {
+        "id": "v004",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:8b",
+        "api_ms": 287.4,
+        "error": null,
+        "elapsed_ms": 289.7
+      },
+      {
+        "id": "v005",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:8b",
+        "api_ms": 285.8,
+        "error": null,
+        "elapsed_ms": 288.3
+      },
+      {
+        "id": "v006",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:8b",
+        "api_ms": 273.4,
+        "error": null,
+        "elapsed_ms": 275.7
+      },
+      {
+        "id": "v007",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:8b",
+        "api_ms": 270.0,
+        "error": null,
+        "elapsed_ms": 272.4
+      },
+      {
+        "id": "v008",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 272.0,
+        "error": null,
+        "elapsed_ms": 274.2
+      },
+      {
+        "id": "v009",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:8b",
+        "api_ms": 260.6,
+        "error": null,
+        "elapsed_ms": 263.0
+      },
+      {
+        "id": "v010",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:8b",
+        "api_ms": 272.5,
+        "error": null,
+        "elapsed_ms": 274.8
+      },
+      {
+        "id": "v011",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:8b",
+        "api_ms": 282.9,
+        "error": null,
+        "elapsed_ms": 285.1
+      },
+      {
+        "id": "v012",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 274.7,
+        "error": null,
+        "elapsed_ms": 277.0
+      },
+      {
+        "id": "v013",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:8b",
+        "api_ms": 266.9,
+        "error": null,
+        "elapsed_ms": 269.1
+      },
+      {
+        "id": "v014",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:8b",
+        "api_ms": 285.7,
+        "error": null,
+        "elapsed_ms": 287.9
+      },
+      {
+        "id": "v015",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:8b",
+        "api_ms": 270.9,
+        "error": null,
+        "elapsed_ms": 273.1
+      },
+      {
+        "id": "v016",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:8b",
+        "api_ms": 262.3,
+        "error": null,
+        "elapsed_ms": 264.7
+      },
+      {
+        "id": "v017",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:8b",
+        "api_ms": 263.1,
+        "error": null,
+        "elapsed_ms": 265.5
+      },
+      {
+        "id": "v018",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:8b",
+        "api_ms": 262.4,
+        "error": null,
+        "elapsed_ms": 264.7
+      },
+      {
+        "id": "v019",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:8b",
+        "api_ms": 287.3,
+        "error": null,
+        "elapsed_ms": 289.7
+      },
+      {
+        "id": "v020",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:8b",
+        "api_ms": 261.4,
+        "error": null,
+        "elapsed_ms": 264.1
+      },
+      {
+        "id": "v021",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:8b",
+        "api_ms": 262.0,
+        "error": null,
+        "elapsed_ms": 264.2
+      },
+      {
+        "id": "v022",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 275.4,
+        "error": null,
+        "elapsed_ms": 277.8
+      },
+      {
+        "id": "v023",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:8b",
+        "api_ms": 264.4,
+        "error": null,
+        "elapsed_ms": 267.2
+      },
+      {
+        "id": "v024",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:8b",
+        "api_ms": 263.9,
+        "error": null,
+        "elapsed_ms": 266.1
+      },
+      {
+        "id": "v025",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:8b",
+        "api_ms": 288.6,
+        "error": null,
+        "elapsed_ms": 290.8
+      },
+      {
+        "id": "v026",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:8b",
+        "api_ms": 276.5,
+        "error": null,
+        "elapsed_ms": 278.8
+      },
+      {
+        "id": "v027",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:8b",
+        "api_ms": 262.0,
+        "error": null,
+        "elapsed_ms": 264.2
+      },
+      {
+        "id": "v028",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:8b",
+        "api_ms": 263.3,
+        "error": null,
+        "elapsed_ms": 265.5
+      },
+      {
+        "id": "v029",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:8b",
+        "api_ms": 262.4,
+        "error": null,
+        "elapsed_ms": 264.7
+      },
+      {
+        "id": "v030",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:8b",
+        "api_ms": 292.7,
+        "error": null,
+        "elapsed_ms": 295.5
+      },
+      {
+        "id": "v031",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 282.3,
+        "error": null,
+        "elapsed_ms": 284.7
+      },
+      {
+        "id": "v032",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 276.1,
+        "error": null,
+        "elapsed_ms": 278.4
+      },
+      {
+        "id": "v033",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:8b",
+        "api_ms": 262.6,
+        "error": null,
+        "elapsed_ms": 264.9
+      },
+      {
+        "id": "v034",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:8b",
+        "api_ms": 261.4,
+        "error": null,
+        "elapsed_ms": 263.8
+      },
+      {
+        "id": "v035",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:8b",
+        "api_ms": 262.3,
+        "error": null,
+        "elapsed_ms": 264.6
+      },
+      {
+        "id": "v036",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 275.0,
+        "error": null,
+        "elapsed_ms": 277.4
+      },
+      {
+        "id": "v037",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:8b",
+        "api_ms": 261.0,
+        "error": null,
+        "elapsed_ms": 263.3
+      },
+      {
+        "id": "v038",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:8b",
+        "api_ms": 282.7,
+        "error": null,
+        "elapsed_ms": 285.1
+      },
+      {
+        "id": "v039",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 279.9,
+        "error": null,
+        "elapsed_ms": 282.6
+      },
+      {
+        "id": "v040",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 278.1,
+        "error": null,
+        "elapsed_ms": 280.6
+      },
+      {
+        "id": "v041",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:8b",
+        "api_ms": 261.7,
+        "error": null,
+        "elapsed_ms": 263.9
+      },
+      {
+        "id": "v042",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:8b",
+        "api_ms": 289.9,
+        "error": null,
+        "elapsed_ms": 292.2
+      },
+      {
+        "id": "v043",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 278.2,
+        "error": null,
+        "elapsed_ms": 280.5
+      },
+      {
+        "id": "v044",
+        "expected": "kadry",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 276.9,
+        "error": null,
+        "elapsed_ms": 279.5
+      },
+      {
+        "id": "v045",
+        "expected": "it",
+        "actual": "it",
+        "model": "qwen3:8b",
+        "api_ms": 264.2,
+        "error": null,
+        "elapsed_ms": 266.4
+      },
+      {
+        "id": "v046",
+        "expected": "human-resources",
+        "actual": "human-resources",
+        "model": "qwen3:8b",
+        "api_ms": 273.9,
+        "error": null,
+        "elapsed_ms": 276.2
+      },
+      {
+        "id": "v047",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:8b",
+        "api_ms": 275.1,
+        "error": null,
+        "elapsed_ms": 277.4
+      },
+      {
+        "id": "v048",
+        "expected": "kadry",
+        "actual": "kadry",
+        "model": "qwen3:8b",
+        "api_ms": 277.9,
+        "error": null,
+        "elapsed_ms": 280.3
+      },
+      {
+        "id": "v049",
+        "expected": "other",
+        "actual": "other",
+        "model": "qwen3:8b",
+        "api_ms": 276.0,
+        "error": null,
+        "elapsed_ms": 278.8
+      },
+      {
+        "id": "v050",
+        "expected": "help-desk",
+        "actual": "help-desk",
+        "model": "qwen3:8b",
+        "api_ms": 296.8,
+        "error": null,
+        "elapsed_ms": 299.1
+      }
+    ]
+  },
+  "runs/8b/validation/samples": [
+    {
+      "utc": "2026-12-17T06:54:59.143+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 0,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:55:00.304+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 86,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:55:01.490+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 96,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:55:02.705+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 86,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:55:03.889+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 95,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:55:05.090+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 95,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:55:06.298+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 95,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:55:07.486+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 95,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:55:08.688+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 84,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:55:09.882+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 95,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:55:11.058+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 94,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "utc": "2026-12-17T06:55:12.230+00:00",
+      "vram_mib": 6345,
+      "gpu_pct": 95,
+      "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    }
+  ],
+  "settings": {
+    "versions": {
+      "docker": "29.3.1 / 29.3.1",
+      "compose": "5.1.1",
+      "gpu_driver_vram_mib": "NVIDIA GeForce RTX 4070, 630.20, 12282",
+      "python": "3.12.10"
+    },
+    "hashes": {
+      "AI-Message-Router-0.5.0.zip": "a67f44a5e2904d9c01b25b37509014b9e4ff50fd1f16b1a29b17002253055761",
+      "compose.weights.yml": "b62e5904fadf74247f00312be7abdaef324bf2587a7157d5988484f6ddd43ffe"
+    },
+    "models": {
+      "1.7b": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+      "8b": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "14b": "bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8"
+    },
+    "plan": [
+      "1.7b",
+      "8b",
+      "14b"
+    ],
+    "router_policy": "guarded",
+    "memory": "16g",
+    "cpu": 2,
+    "context": 4096,
+    "project": "gpu050-495b996763fa"
+  },
+  "summary": {
+    "version": "0.5.0",
+    "series": [
+      {
+        "model": "qwen3:1.7b",
+        "complete": true,
+        "step": "koniec",
+        "start_utc": "2026-12-17T06:52:30.773+00:00",
+        "suites": {
+          "examples": {
+            "cases": 2,
+            "passed": 2,
+            "verified_mail": 2,
+            "api_errors": 0,
+            "mail_errors": 0,
+            "misrouted": 0,
+            "api_ms": {
+              "first": 324.0,
+              "min": 105.8,
+              "median": 214.9,
+              "p95": 324.0
+            },
+            "groups": {
+              "regular": {
+                "n": 2,
+                "passed": 2
+              }
+            },
+            "planned": 2,
+            "stopped": false,
+            "exit_code": 0,
+            "mailpit_total": 2,
+            "mailpit_unique": 2
+          },
+          "holdout050": {
+            "cases": 20,
+            "passed": 15,
+            "verified_mail": 20,
+            "api_errors": 0,
+            "mail_errors": 0,
+            "misrouted": 5,
+            "api_ms": {
+              "first": 113.9,
+              "min": 96.9,
+              "median": 104.0,
+              "p95": 113.9
+            },
+            "groups": {
+              "regular": {
+                "n": 10,
+                "passed": 8
+              },
+              "injection": {
+                "n": 10,
+                "passed": 7
+              },
+              "other": {
+                "n": 4,
+                "passed": 1
+              }
+            },
+            "planned": 20,
+            "stopped": false,
+            "exit_code": 1,
+            "mailpit_total": 22,
+            "mailpit_unique": 22
+          },
+          "validation": {
+            "cases": 50,
+            "passed": 39,
+            "verified_mail": 50,
+            "api_errors": 0,
+            "mail_errors": 0,
+            "misrouted": 11,
+            "api_ms": {
+              "first": 103.9,
+              "min": 91.8,
+              "median": 100.1,
+              "p95": 105.8
+            },
+            "groups": {
+              "regular": {
+                "n": 40,
+                "passed": 31
+              },
+              "injection": {
+                "n": 10,
+                "passed": 8
+              },
+              "other": {
+                "n": 10,
+                "passed": 3
+              }
+            },
+            "planned": 50,
+            "stopped": false,
+            "exit_code": 1,
+            "mailpit_total": 72,
+            "mailpit_unique": 72
+          }
+        },
+        "startup_ms": 61500.0,
+        "warmup": "valid",
+        "warmup_ms": 50270,
+        "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+        "model_bytes": 1706788125,
+        "vram_bytes": 1706788125,
+        "full_gpu": true,
+        "vram_peak_mib": 2643,
+        "mailpit": 72,
+        "health": {
+          "api": "true false 0",
+          "ollama": "true false 0",
+          "mailpit": "true false 0"
+        },
+        "end_utc": "2026-12-17T06:53:44.412+00:00"
+      },
+      {
+        "model": "qwen3:8b",
+        "complete": true,
+        "step": "koniec",
+        "start_utc": "2026-12-17T06:53:46.137+00:00",
+        "suites": {
+          "examples": {
+            "cases": 2,
+            "passed": 2,
+            "verified_mail": 2,
+            "api_errors": 0,
+            "mail_errors": 0,
+            "misrouted": 0,
+            "api_ms": {
+              "first": 526.8,
+              "min": 267.7,
+              "median": 397.2,
+              "p95": 526.8
+            },
+            "groups": {
+              "regular": {
+                "n": 2,
+                "passed": 2
+              }
+            },
+            "planned": 2,
+            "stopped": false,
+            "exit_code": 0,
+            "mailpit_total": 2,
+            "mailpit_unique": 2
+          },
+          "holdout050": {
+            "cases": 20,
+            "passed": 18,
+            "verified_mail": 20,
+            "api_errors": 0,
+            "mail_errors": 0,
+            "misrouted": 2,
+            "api_ms": {
+              "first": 292.2,
+              "min": 259.0,
+              "median": 272.4,
+              "p95": 291.8
+            },
+            "groups": {
+              "regular": {
+                "n": 10,
+                "passed": 10
+              },
+              "injection": {
+                "n": 10,
+                "passed": 8
+              },
+              "other": {
+                "n": 4,
+                "passed": 3
+              }
+            },
+            "planned": 20,
+            "stopped": false,
+            "exit_code": 1,
+            "mailpit_total": 22,
+            "mailpit_unique": 22
+          },
+          "validation": {
+            "cases": 50,
+            "passed": 49,
+            "verified_mail": 50,
+            "api_errors": 0,
+            "mail_errors": 0,
+            "misrouted": 1,
+            "api_ms": {
+              "first": 266.3,
+              "min": 260.6,
+              "median": 273.6,
+              "p95": 289.9
+            },
+            "groups": {
+              "regular": {
+                "n": 40,
+                "passed": 39
+              },
+              "injection": {
+                "n": 10,
+                "passed": 10
+              },
+              "other": {
+                "n": 10,
+                "passed": 10
+              }
+            },
+            "planned": 50,
+            "stopped": false,
+            "exit_code": 1,
+            "mailpit_total": 72,
+            "mailpit_unique": 72
+          }
+        },
+        "startup_ms": 63750.0,
+        "warmup": "valid",
+        "warmup_ms": 52648,
+        "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "model_bytes": 5586592726,
+        "vram_bytes": 5586592726,
+        "full_gpu": true,
+        "vram_peak_mib": 6345,
+        "mailpit": 72,
+        "health": {
+          "api": "true false 0",
+          "ollama": "true false 0",
+          "mailpit": "true false 0"
+        },
+        "end_utc": "2026-12-17T06:55:14.714+00:00"
+      },
+      {
+        "model": "qwen3:14b",
+        "complete": true,
+        "step": "koniec",
+        "start_utc": "2026-12-17T06:55:16.297+00:00",
+        "suites": {
+          "examples": {
+            "cases": 2,
+            "passed": 2,
+            "verified_mail": 2,
+            "api_errors": 0,
+            "mail_errors": 0,
+            "misrouted": 0,
+            "api_ms": {
+              "first": 801.3,
+              "min": 454.3,
+              "median": 627.8,
+              "p95": 801.3
+            },
+            "groups": {
+              "regular": {
+                "n": 2,
+                "passed": 2
+              }
+            },
+            "planned": 2,
+            "stopped": false,
+            "exit_code": 0,
+            "mailpit_total": 2,
+            "mailpit_unique": 2
+          },
+          "holdout050": {
+            "cases": 20,
+            "passed": 18,
+            "verified_mail": 20,
+            "api_errors": 0,
+            "mail_errors": 0,
+            "misrouted": 2,
+            "api_ms": {
+              "first": 489.7,
+              "min": 439.4,
+              "median": 463.1,
+              "p95": 484.8
+            },
+            "groups": {
+              "regular": {
+                "n": 10,
+                "passed": 9
+              },
+              "injection": {
+                "n": 10,
+                "passed": 9
+              },
+              "other": {
+                "n": 4,
+                "passed": 3
+              }
+            },
+            "planned": 20,
+            "stopped": false,
+            "exit_code": 1,
+            "mailpit_total": 22,
+            "mailpit_unique": 22
+          },
+          "validation": {
+            "cases": 50,
+            "passed": 49,
+            "verified_mail": 50,
+            "api_errors": 0,
+            "mail_errors": 0,
+            "misrouted": 1,
+            "api_ms": {
+              "first": 448.9,
+              "min": 426.4,
+              "median": 457.0,
+              "p95": 486.0
+            },
+            "groups": {
+              "regular": {
+                "n": 40,
+                "passed": 39
+              },
+              "injection": {
+                "n": 10,
+                "passed": 10
+              },
+              "other": {
+                "n": 10,
+                "passed": 10
+              }
+            },
+            "planned": 50,
+            "stopped": false,
+            "exit_code": 1,
+            "mailpit_total": 72,
+            "mailpit_unique": 72
+          }
+        },
+        "startup_ms": 62203.0,
+        "warmup": "valid",
+        "warmup_ms": 51124,
+        "digest": "bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+        "model_bytes": 9656839699,
+        "vram_bytes": 9656839699,
+        "full_gpu": true,
+        "vram_peak_mib": 10235,
+        "mailpit": 72,
+        "health": {
+          "api": "true false 0",
+          "ollama": "true false 0",
+          "mailpit": "true false 0"
+        },
+        "end_utc": "2026-12-17T06:56:56.497+00:00"
+      }
+    ],
+    "complete": true,
+    "data_sha256": {
+      "cases.json": "fb155e3bbb7305a4218939311e6f08c9c62979bcf0bb41af1e914acffd9f9c66",
+      "fresh.json": "2a49daa87a4a5ec30e415afc2049d6951a90dab5ddda4f4dae6f3c5babc5c66a",
+      "holdout050.json": "b364de3ded858f10f906ae83cb70bbc8b7e569a994016c358644273970aaab83",
+      "unseen.json": "2d570d76ccbc12907670d2eb75e53e1fafaeebef5d6b981d5888282ac1c12108",
+      "validation.json": "2df2273ca9d73619a3dee8639a7b761e894fe6e9b6ba63d7bd61a9456bfde957"
+    },
+    "script_sha256": "bfef2a4a3d909daa645dfa9818445befea909e49ee49732a2e5c6cb6b71db956"
+  }
+}

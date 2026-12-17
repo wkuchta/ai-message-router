@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+reports/
+*.log
+htpasswd
+password
+*.key
+AI-Message-Router-Demo-*.html

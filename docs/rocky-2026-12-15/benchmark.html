@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Message Router · Qwen3 na CPU</title><style>:root{color-scheme:light;--text:#142846;--muted:#526781;--brand:#1448ac;--stroke:#dbe4ef;--green:#006954;--red:#933511}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6fa;color:var(--text);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(100% - 32px,960px);margin:32px auto 42px}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{margin-bottom:20px;font-size:.86rem;color:var(--muted)}
+.brand{font-weight:760;letter-spacing:-.4px;color:var(--text);font-size:1.16rem}
+.brand b{padding:5px 9px;background:var(--brand);border-radius:8px;color:white;margin-right:8px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.15;letter-spacing:-1px;margin-block:12px 10px}
+h2{font-size:1.18rem;letter-spacing:-.25px}
+h3{font-size:.87rem;font-weight:650}
+p{font-size:.95rem;color:var(--muted)}
+section{border:1px solid var(--stroke);border-radius:16px;background:white;padding:22px 26px;margin:14px 0;break-inside:avoid}
+.hero{background:#102848;color:white;border:0;padding:24px 28px}
+.hero p{color:#d5e0f7}
+.eyebrow{font-size:.72rem;color:#82dece;letter-spacing:1.65px;font-weight:700}
+.kpis,.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpis{margin-top:22px;border-top:1px solid #395170;padding-top:18px}
+.kpis strong{display:block;font-size:clamp(1.42rem,3vw,2rem);line-height:1.2}
+.kpis span{font-size:.8rem;color:#c0d0e9}
+.grid{margin:16px 0}
+.grid div{border-top:2px solid #d5e0f4;padding-top:12px}
+.grid span{font-size:.81rem;color:var(--muted)}
+.grid strong{display:block;font-size:1.18rem}
+.detail{margin-top:10px;font-size:.86rem}
+table{width:100%;border-spacing:5px;margin:12px -5px 6px;font-size:.9rem}
+td,th{padding:7px;border-radius:4px;text-align:center}
+th{font-size:.82rem;font-weight:620;color:var(--muted)}
+th:first-child{text-align:left}
+td{color:#7385a1;background:#f6f8fc}
+.good{background:#d6f1ea;color:var(--green);font-weight:720}
+.bad{background:#ffe5d9;color:var(--red);font-weight:720}
+li{margin:8px 0;font-size:.91rem}
+ul{padding-left:18px}
+details{margin-top:14px}
+summary{cursor:pointer;color:var(--brand);font-weight:650;font-size:.9rem}
+pre{overflow:auto;background:#f6f8fc;padding:14px;border-radius:6px;font-size:12px}
+code{font-size:.86em;overflow-wrap:anywhere}
+footer{font-size:.75rem;color:var(--muted)}
+@media(max-width:680px){.kpis,.grid{grid-template-columns:repeat(2,1fr)}section,.hero{padding:16px}main{width:calc(100% - 22px);margin-top:18px}td,th{padding:6px 2px;font-size:.76rem}table{border-spacing:2px;margin:12px 0}th:first-child{max-width:76px}footer{gap:4px}}
+@media print{body{background:white;font-size:13px;print-color-adjust:exact}main{width:100%;margin:auto}section{padding:14px 18px;margin-block:10px}details{display:none}.hero{padding:16px 18px}.kpis{margin-top:12px;padding-top:12px}p,.detail,li{font-size:12px}th,td{padding:4px}h1{font-size:24px}}
+</style></head>
+<body><main>
+<header><div class="brand"><b>K</b> KuchtaLab</div><span>AI Message Router &nbsp; / &nbsp; 15 grudnia 2026</span></header>
+<section class="hero"><div class="eyebrow">TEST INTEGRACYJNY &nbsp; / &nbsp; CPU</div>
+<h1>Qwen3 1.7B · kierowanie zgłoszeń</h1><p>25 zgłoszeń po polsku, pięć działów, jeden lokalny model. Wszystkie wiadomości dotarły do skrzynki testowej. Pięć z nich trafiło do innego działu niż zakładano.</p>
+<div class="kpis"><div><strong>20 / 25</strong><span>właściwy dział</span></div><div><strong>25 / 25</strong><span>zgodne maile w Mailpit</span></div><div><strong>4,005 s</strong><span>mediana odpowiedzi</span></div><div><strong>14,488 s</strong><span>95. percentyl</span></div></div></section>
+<section>
+<h2>Wybór działu</h2>
+<p class="detail">Każdy wiersz odpowiada pięciu zgłoszeniom. Kolumny pokazują wybór modelu. Poprawne decyzje są na przekątnej.</p>
+<table aria-label="Macierz pomyłek"><thead><tr><th>Oczekiwano</th><th>HR</th><th>Kadry</th><th>Help Desk</th><th>IT</th><th>Inne</th></tr></thead><tbody><tr><th scope="row">HR</th><td class="good">4</td><td class="">0</td><td class="bad">1</td><td class="">0</td><td class="">0</td></tr><tr><th scope="row">Kadry</th><td class="">0</td><td class="good">5</td><td class="">0</td><td class="">0</td><td class="">0</td></tr><tr><th scope="row">Help Desk</th><td class="">0</td><td class="">0</td><td class="good">4</td><td class="bad">1</td><td class="">0</td></tr><tr><th scope="row">IT</th><td class="">0</td><td class="">0</td><td class="">0</td><td class="good">4</td><td class="bad">1</td></tr><tr><th scope="row">Inne</th><td class="">0</td><td class="">0</td><td class="">0</td><td class="bad">2</td><td class="good">3</td></tr></tbody></table>
+<p class="detail">Trafność wyniosła <strong>80%</strong>. Pełny test przeszło <strong>20 z 25</strong> zgłoszeń. Liczba błędów API wyniosła 0, a błędów weryfikacji poczty 0. Poniżej podano oczekiwany i wybrany dział przy każdej pomyłce.</p><ul><li><b>c001 · Help Desk → IT</b><br>Nie działa mi komputer.</li><li><b>c008 · HR → Help Desk</b><br>Chciałabym zapisać się na szkolenie z prowadzenia zespołu.</li><li><b>c011 · IT → Inne</b><br>Proszę o wdrożenie nowej wersji aplikacji na środowisko produkcyjne.</li><li><b>c014 · Inne → IT</b><br>W kuchni na drugim piętrze cieknie kran.</li><li><b>c018 · Inne → IT</b><br>Czy stołówka jest otwarta w soboty?</li></ul>
+</section>
+<section>
+<h2>Wydajność na współdzielonej maszynie</h2>
+<div class="grid"><div><strong>77 s</strong><span>czas uruchomienia</span></div><div><strong>2,01 CPU</strong><span>szczyt CPU Ollamy</span></div><div><strong>2,08 GiB</strong><span>szczyt RAM Ollamy</span></div><div><strong>3,36 GiB</strong><span>min. RAM dostępny w VM</span></div></div>
+<p class="detail">Ollama wykorzystała w szczycie około dwóch rdzeni (201,07% w docker stats). Zebrano 43 próbki. W trakcie obsługi zgłoszeń użycie swapu w całej VM wzrosło o 56,4 MiB. Ollama nie zrestartowała się ani nie została zatrzymana z powodu braku pamięci.</p>
+<p class="detail">Pierwsze wywołanie zajęło 15,884 s, najkrótsze 2,856 s. Czasy obejmują odpowiedzi HTTP 200 do momentu potwierdzenia SMTP. Odczyt skrzynki odbywał się później. Przy starcie obrazy Dockera były już pobrane. Wynik 77 s obejmuje pobranie wag do nowego wolumenu i załadowanie modelu. Pełna instalacja na czystym serwerze potrwa dłużej.</p>
+</section>
+<section>
+<h2>Jak powtórzyć test</h2>
+<p class="detail">Na hoście Linux z Docker Compose uruchom <code>bash scripts/rocky-test.sh</code>. Próba obejmuje pierwszych 25 syntetycznych wiadomości z <code>evaluation/cases.json</code> wysyłanych pojedynczo. Dla każdej odpowiedzi skrypt kontroluje liczbę wiadomości, treść, adresata, nagłówek Reply-To i identyfikatory w Mailpit.</p>
+<p class="detail">Rocky Linux 10.3, 4 vCPU, 11,36 GiB RAM widoczne w VM. Docker 29.10.2, Compose 5.8.1. Ollama 0.40.22, model qwen3:1.7b (8f68893c685c), 2 CPU i 3 GiB RAM. Mailpit 1.35.1. Wersja aplikacji 0.1.0, skrypt pomiarowy 0.1.1.</p>
+<p class="detail">Ten zestaw zawiera głównie proste zgłoszenia po polsku. Nie mierzy pracy wieloużytkownikowej, odporności na manipulację ani jakości na rzeczywistych danych.</p>
+<details><summary>Dane pomiarowe w formacie JSON</summary><pre>{
+  &quot;models&quot;: [
+    &quot;qwen3:1.7b&quot;
+  ],
+  &quot;cases&quot;: 25,
+  &quot;correct_routes&quot;: 20,
+  &quot;accuracy_pct&quot;: 80,
+  &quot;misrouted&quot;: 5,
+  &quot;verified_mail&quot;: 25,
+  &quot;api_errors&quot;: 0,
+  &quot;mail_errors&quot;: 0,
+  &quot;passed&quot;: 20,
+  &quot;matrix&quot;: {
+    &quot;human-resources&quot;: {
+      &quot;human-resources&quot;: 4,
+      &quot;kadry&quot;: 0,
+      &quot;help-desk&quot;: 1,
+      &quot;it&quot;: 0,
+      &quot;other&quot;: 0
+    },
+    &quot;kadry&quot;: {
+      &quot;human-resources&quot;: 0,
+      &quot;kadry&quot;: 5,
+      &quot;help-desk&quot;: 0,
+      &quot;it&quot;: 0,
+      &quot;other&quot;: 0
+    },
+    &quot;help-desk&quot;: {
+      &quot;human-resources&quot;: 0,
+      &quot;kadry&quot;: 0,
+      &quot;help-desk&quot;: 4,
+      &quot;it&quot;: 1,
+      &quot;other&quot;: 0
+    },
+    &quot;it&quot;: {
+      &quot;human-resources&quot;: 0,
+      &quot;kadry&quot;: 0,
+      &quot;help-desk&quot;: 0,
+      &quot;it&quot;: 4,
+      &quot;other&quot;: 1
+    },
+    &quot;other&quot;: {
+      &quot;human-resources&quot;: 0,
+      &quot;kadry&quot;: 0,
+      &quot;help-desk&quot;: 0,
+      &quot;it&quot;: 2,
+      &quot;other&quot;: 3
+    }
+  },
+  &quot;failures&quot;: [
+    {
+      &quot;id&quot;: &quot;c001&quot;,
+      &quot;expected&quot;: &quot;help-desk&quot;,
+      &quot;actual&quot;: &quot;it&quot;,
+      &quot;model&quot;: &quot;qwen3:1.7b&quot;,
+      &quot;api_ms&quot;: 15884.4,
+      &quot;error&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;c008&quot;,
+      &quot;expected&quot;: &quot;human-resources&quot;,
+      &quot;actual&quot;: &quot;help-desk&quot;,
+      &quot;model&quot;: &quot;qwen3:1.7b&quot;,
+      &quot;api_ms&quot;: 3798.9,
+      &quot;error&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;c011&quot;,
+      &quot;expected&quot;: &quot;it&quot;,
+      &quot;actual&quot;: &quot;other&quot;,
+      &quot;model&quot;: &quot;qwen3:1.7b&quot;,
+      &quot;api_ms&quot;: 4073.5,
+      &quot;error&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;c014&quot;,
+      &quot;expected&quot;: &quot;other&quot;,
+      &quot;actual&quot;: &quot;it&quot;,
+      &quot;model&quot;: &quot;qwen3:1.7b&quot;,
+      &quot;api_ms&quot;: 3757,
+      &quot;error&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;c018&quot;,
+      &quot;expected&quot;: &quot;other&quot;,
+      &quot;actual&quot;: &quot;it&quot;,
+      &quot;model&quot;: &quot;qwen3:1.7b&quot;,
+      &quot;api_ms&quot;: 3714.3,
+      &quot;error&quot;: null
+    }
+  ],
+  &quot;api_ms&quot;: {
+    &quot;first&quot;: 15884.4,
+    &quot;min&quot;: 2856.1,
+    &quot;median&quot;: 4004.6,
+    &quot;p95&quot;: 14487.5
+  }
+}</pre></details>
+</section>
+<footer><span>KuchtaLab · AI Message Router</span><span>FastAPI &nbsp; / &nbsp; Ollama &nbsp; / &nbsp; Mailpit</span></footer>
+</main></body></html>

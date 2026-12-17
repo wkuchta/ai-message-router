@@ -1,0 +1,39 @@
+# Use with the root docker-compose.yml. Paths are relative to that first file.
+services:
+  api:
+    networks: [default, demo]
+  demo-gate:
+    image: nginx:stable
+    entrypoint: ["nginx", "-g", "daemon off;"]
+    user: "${DEMO_USER:?set DEMO_USER to non-root uid and gid}"
+    depends_on:
+      api:
+        condition: service_healthy
+    networks: [demo]
+    ports:
+      - "127.0.0.1:${DEMO_PORT:-18743}:8080"
+    volumes:
+      - type: bind
+        source: ./deploy/demo/nginx.conf
+        target: /etc/nginx/nginx.conf
+        read_only: true
+        bind:
+          create_host_path: false
+          selinux: Z
+      - type: bind
+        source: "${DEMO_DIR:?set DEMO_DIR to an absolute private directory}/htpasswd"
+        target: /etc/nginx/htpasswd
+        read_only: true
+        bind:
+          create_host_path: false
+          selinux: Z
+    read_only: true
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=8m,mode=1777
+    mem_limit: 64m
+    cpus: 0.25
+    pids_limit: 16
+networks:
+  demo: {}

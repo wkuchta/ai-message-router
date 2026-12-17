@@ -1,0 +1,16 @@
+**
+!Dockerfile
+!requirements.txt
+!app/
+!app/**
+!tests/
+!tests/**
+!benchmark.py
+!evaluation/
+!evaluation/cases.json
+!evaluation/fresh.json
+!evaluation/unseen.json
+!evaluation/validation.json
+!evaluation/holdout050.json
+**/__pycache__/
+**/*.pyc

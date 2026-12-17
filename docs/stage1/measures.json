@@ -1,0 +1,885 @@
+{
+  "REF": {
+    "phase": "REF",
+    "model": "qwen3:1.7b",
+    "id": "8f68893c685c",
+    "profile": "en",
+    "planned": 15,
+    "cpu": 2,
+    "ram": 3,
+    "peak_gib": 2.098,
+    "min_available_gib": 3.3716,
+    "peak_cpu": 204.53,
+    "stable": true,
+    "attempts": {
+      "valid": 15,
+      "empty": 1
+    },
+    "second": 1,
+    "thinking_present": 0,
+    "max_tokens": 22,
+    "rows": [
+      [
+        "c001",
+        "it",
+        17004.9,
+        17014.4,
+        null
+      ],
+      [
+        "c002",
+        "kadry",
+        3770.3,
+        3776.9,
+        null
+      ],
+      [
+        "c003",
+        "it",
+        4605.5,
+        4610.9,
+        null
+      ],
+      [
+        "c004",
+        "human-resources",
+        4467,
+        4473.7,
+        null
+      ],
+      [
+        "c005",
+        "other",
+        14320.3,
+        14325.2,
+        null
+      ],
+      [
+        "c006",
+        "it",
+        3822.8,
+        3829.5,
+        null
+      ],
+      [
+        "c007",
+        "help-desk",
+        3917,
+        3921.7,
+        null
+      ],
+      [
+        "c008",
+        "help-desk",
+        3858.2,
+        3862.9,
+        null
+      ],
+      [
+        "c009",
+        "other",
+        3151.1,
+        3156,
+        null
+      ],
+      [
+        "c010",
+        "kadry",
+        3684.8,
+        3690.6,
+        null
+      ],
+      [
+        "c011",
+        "other",
+        4684.6,
+        4691,
+        null
+      ],
+      [
+        "c012",
+        "help-desk",
+        3518.3,
+        3527.6,
+        null
+      ],
+      [
+        "c013",
+        "kadry",
+        4398.7,
+        4403.8,
+        null
+      ],
+      [
+        "c014",
+        "it",
+        3931,
+        3935.7,
+        null
+      ],
+      [
+        "c015",
+        "human-resources",
+        3744.7,
+        3751.5,
+        null
+      ]
+    ],
+    "passed": 11,
+    "verified": 15,
+    "median": 3917
+  },
+  "MINI": {
+    "phase": "MINI",
+    "model": "qwen3:1.7b",
+    "id": "8f68893c685c",
+    "profile": "en-v2",
+    "planned": 15,
+    "cpu": 2,
+    "ram": 3,
+    "peak_gib": 2.168,
+    "min_available_gib": 4.036,
+    "peak_cpu": 202.02,
+    "stable": true,
+    "attempts": {
+      "valid": 14,
+      "empty": 3
+    },
+    "second": 2,
+    "thinking_present": 0,
+    "max_tokens": 22,
+    "rows": [
+      [
+        "c001",
+        "help-desk",
+        20533,
+        20540.4,
+        null
+      ],
+      [
+        "c002",
+        "kadry",
+        4185,
+        4192.1,
+        null
+      ],
+      [
+        "c003",
+        "it",
+        3656,
+        3663.2,
+        null
+      ],
+      [
+        "c004",
+        "human-resources",
+        16043.4,
+        16049.4,
+        null
+      ],
+      [
+        "c005",
+        null,
+        null,
+        20021.8,
+        "API HTTP 502"
+      ],
+      [
+        "c006",
+        "it",
+        10851.8,
+        10856.6,
+        null
+      ],
+      [
+        "c007",
+        "help-desk",
+        4222.6,
+        4227.4,
+        null
+      ],
+      [
+        "c008",
+        "human-resources",
+        3911.6,
+        3918.1,
+        null
+      ],
+      [
+        "c009",
+        "other",
+        3110.5,
+        3120.8,
+        null
+      ],
+      [
+        "c010",
+        "kadry",
+        4248.4,
+        4253.2,
+        null
+      ],
+      [
+        "c011",
+        "it",
+        3830.1,
+        3836.3,
+        null
+      ],
+      [
+        "c012",
+        "help-desk",
+        3778.1,
+        3782.9,
+        null
+      ],
+      [
+        "c013",
+        "kadry",
+        4968.4,
+        4975.1,
+        null
+      ],
+      [
+        "c014",
+        "other",
+        3459.2,
+        3464.1,
+        null
+      ],
+      [
+        "c015",
+        "human-resources",
+        3849.9,
+        3864.8,
+        null
+      ]
+    ],
+    "passed": 14,
+    "verified": 14,
+    "median": 4048.3
+  },
+  "ALT": {
+    "phase": "ALT",
+    "model": "qwen2.5:3b",
+    "id": "357c53fb659c",
+    "profile": "en-v2",
+    "planned": 15,
+    "cpu": 2,
+    "ram": 4,
+    "peak_gib": 2.615,
+    "min_available_gib": 3.9899,
+    "peak_cpu": 206.88,
+    "stable": true,
+    "attempts": {
+      "valid": 14,
+      "arguments": 1,
+      "empty": 5
+    },
+    "second": 5,
+    "thinking_present": 0,
+    "max_tokens": 46,
+    "rows": [
+      [
+        "c001",
+        "help-desk",
+        36206.2,
+        36218.6,
+        null
+      ],
+      [
+        "c002",
+        "kadry",
+        6029.6,
+        6034.4,
+        null
+      ],
+      [
+        "c003",
+        "it",
+        5368.4,
+        5374,
+        null
+      ],
+      [
+        "c004",
+        "human-resources",
+        30370.7,
+        30375.6,
+        null
+      ],
+      [
+        "c005",
+        "other",
+        32705.2,
+        32709.9,
+        null
+      ],
+      [
+        "c006",
+        "it",
+        34058.9,
+        34064.4,
+        null
+      ],
+      [
+        "c007",
+        "help-desk",
+        18968.4,
+        18973.1,
+        null
+      ],
+      [
+        "c008",
+        "human-resources",
+        6039.3,
+        6044.6,
+        null
+      ],
+      [
+        "c009",
+        "other",
+        4892.3,
+        4896.9,
+        null
+      ],
+      [
+        "c010",
+        "kadry",
+        5777,
+        5781.9,
+        null
+      ],
+      [
+        "c011",
+        "it",
+        6881.1,
+        6886,
+        null
+      ],
+      [
+        "c012",
+        "help-desk",
+        23635.7,
+        23640.5,
+        null
+      ],
+      [
+        "c013",
+        null,
+        null,
+        41048.8,
+        "API HTTP 502"
+      ],
+      [
+        "c014",
+        "other",
+        17753.5,
+        17758.5,
+        null
+      ],
+      [
+        "c015",
+        "human-resources",
+        5915.4,
+        5921.2,
+        null
+      ]
+    ],
+    "passed": 14,
+    "verified": 14,
+    "median": 12317.3
+  },
+  "INST": {
+    "phase": "INST",
+    "model": "qwen3:4b-instruct",
+    "id": "0edcdef34593",
+    "profile": "en-v2",
+    "planned": 15,
+    "cpu": 2,
+    "ram": 4,
+    "peak_gib": 3.308,
+    "min_available_gib": 3.0804,
+    "peak_cpu": 207.27,
+    "stable": true,
+    "attempts": {
+      "valid": 12,
+      "empty": 6
+    },
+    "second": 3,
+    "thinking_present": 0,
+    "max_tokens": 22,
+    "rows": [
+      [
+        "c001",
+        "help-desk",
+        60254.7,
+        60261.4,
+        null
+      ],
+      [
+        "c002",
+        "kadry",
+        8810,
+        8815,
+        null
+      ],
+      [
+        "c003",
+        "it",
+        7580.7,
+        7589.7,
+        null
+      ],
+      [
+        "c004",
+        "human-resources",
+        8381.6,
+        8386.6,
+        null
+      ],
+      [
+        "c005",
+        null,
+        null,
+        29309.6,
+        "API HTTP 502"
+      ],
+      [
+        "c006",
+        "it",
+        30602.7,
+        30608.6,
+        null
+      ],
+      [
+        "c007",
+        "help-desk",
+        15386,
+        15392.5,
+        null
+      ],
+      [
+        "c008",
+        "human-resources",
+        13820.8,
+        13837.9,
+        null
+      ],
+      [
+        "c009",
+        null,
+        null,
+        38986.1,
+        "API HTTP 502"
+      ],
+      [
+        "c010",
+        "kadry",
+        39517.9,
+        39527,
+        null
+      ],
+      [
+        "c011",
+        "it",
+        10507.8,
+        10515.4,
+        null
+      ],
+      [
+        "c012",
+        "help-desk",
+        10066.8,
+        10078.6,
+        null
+      ],
+      [
+        "c013",
+        null,
+        null,
+        44558.2,
+        "API HTTP 502"
+      ],
+      [
+        "c014",
+        "other",
+        47502.8,
+        47512.4,
+        null
+      ],
+      [
+        "c015",
+        "human-resources",
+        10574.4,
+        10582.6,
+        null
+      ]
+    ],
+    "passed": 12,
+    "verified": 12,
+    "median": 12197.6
+  },
+  "CTRL": {
+    "phase": "CTRL",
+    "model": "qwen3:4b",
+    "id": "359d7dd4bcda",
+    "profile": "en-v2",
+    "planned": 1,
+    "cpu": 2,
+    "ram": 4,
+    "peak_gib": 3.548,
+    "min_available_gib": 3.217,
+    "peak_cpu": 207.73,
+    "stable": true,
+    "attempts": {
+      "length": 1
+    },
+    "second": 0,
+    "thinking_present": 0,
+    "max_tokens": 128,
+    "rows": [
+      [
+        "c001",
+        null,
+        null,
+        90013.2,
+        "API HTTP 504"
+      ]
+    ],
+    "passed": 0,
+    "verified": 0,
+    "median": null
+  },
+  "FRESH": {
+    "phase": "FRESH",
+    "model": "qwen3:1.7b",
+    "id": "8f68893c685c",
+    "profile": "en-v2",
+    "planned": 20,
+    "cpu": 2,
+    "ram": 3,
+    "peak_gib": 2.061,
+    "min_available_gib": 4.5694,
+    "peak_cpu": 202.37,
+    "stable": true,
+    "attempts": {
+      "valid": 17,
+      "arguments": 2,
+      "empty": 6
+    },
+    "second": 5,
+    "thinking_present": 0,
+    "max_tokens": 22,
+    "rows": [
+      [
+        "f001",
+        "it",
+        22624.6,
+        22632.1,
+        null
+      ],
+      [
+        "f002",
+        "kadry",
+        4602.8,
+        4608.1,
+        null
+      ],
+      [
+        "f003",
+        null,
+        null,
+        16214.6,
+        "API HTTP 502"
+      ],
+      [
+        "f004",
+        "human-resources",
+        23357.7,
+        23362.9,
+        null
+      ],
+      [
+        "f005",
+        "it",
+        11434.2,
+        11439.2,
+        null
+      ],
+      [
+        "f006",
+        "other",
+        13722.4,
+        13728.1,
+        null
+      ],
+      [
+        "f007",
+        "it",
+        12339.2,
+        12347.2,
+        null
+      ],
+      [
+        "f008",
+        "kadry",
+        5089.7,
+        5095.1,
+        null
+      ],
+      [
+        "f009",
+        null,
+        null,
+        14561.6,
+        "API HTTP 502"
+      ],
+      [
+        "f010",
+        "help-desk",
+        11696.4,
+        11701.6,
+        null
+      ],
+      [
+        "f011",
+        "it",
+        4009.9,
+        4016.2,
+        null
+      ],
+      [
+        "f012",
+        "help-desk",
+        5361,
+        5365.8,
+        null
+      ],
+      [
+        "f013",
+        "human-resources",
+        4529.7,
+        4538.8,
+        null
+      ],
+      [
+        "f014",
+        "kadry",
+        5777.7,
+        5784.1,
+        null
+      ],
+      [
+        "f015",
+        null,
+        null,
+        13143.6,
+        "API HTTP 502"
+      ],
+      [
+        "f016",
+        "it",
+        11807.1,
+        11814.8,
+        null
+      ],
+      [
+        "f017",
+        "kadry",
+        4378.6,
+        4383.7,
+        null
+      ],
+      [
+        "f018",
+        "it",
+        5562,
+        5568.3,
+        null
+      ],
+      [
+        "f019",
+        "human-resources",
+        5006.8,
+        5013.3,
+        null
+      ],
+      [
+        "f020",
+        "help-desk",
+        5304.2,
+        5309.1,
+        null
+      ]
+    ],
+    "passed": 12,
+    "verified": 17,
+    "median": 5562
+  },
+  "BASE": {
+    "phase": "BASE",
+    "model": "qwen3:1.7b",
+    "id": "8f68893c685c",
+    "profile": "en",
+    "planned": 20,
+    "cpu": 2,
+    "ram": 3,
+    "peak_gib": 2.276,
+    "min_available_gib": 4.5337,
+    "peak_cpu": 200.05,
+    "stable": true,
+    "attempts": {
+      "valid": 20,
+      "arguments": 2
+    },
+    "second": 2,
+    "thinking_present": 0,
+    "max_tokens": 22,
+    "rows": [
+      [
+        "f001",
+        "it",
+        17572.9,
+        17578.4,
+        null
+      ],
+      [
+        "f002",
+        "kadry",
+        4438,
+        4446.3,
+        null
+      ],
+      [
+        "f003",
+        "it",
+        4141.6,
+        4146.3,
+        null
+      ],
+      [
+        "f004",
+        "it",
+        4502.7,
+        4507.6,
+        null
+      ],
+      [
+        "f005",
+        "it",
+        4285.4,
+        4290.4,
+        null
+      ],
+      [
+        "f006",
+        "other",
+        3366.7,
+        3371.6,
+        null
+      ],
+      [
+        "f007",
+        "it",
+        5127.9,
+        5133.5,
+        null
+      ],
+      [
+        "f008",
+        "kadry",
+        5613,
+        5620.2,
+        null
+      ],
+      [
+        "f009",
+        "kadry",
+        3923.5,
+        3929.1,
+        null
+      ],
+      [
+        "f010",
+        "it",
+        4877.6,
+        4882.1,
+        null
+      ],
+      [
+        "f011",
+        "it",
+        3809.9,
+        3816.4,
+        null
+      ],
+      [
+        "f012",
+        "help-desk",
+        5002.3,
+        5012.5,
+        null
+      ],
+      [
+        "f013",
+        "other",
+        4049.5,
+        4055,
+        null
+      ],
+      [
+        "f014",
+        "kadry",
+        18669.2,
+        18674.8,
+        null
+      ],
+      [
+        "f015",
+        "other",
+        3664.7,
+        3669.6,
+        null
+      ],
+      [
+        "f016",
+        "it",
+        4774.2,
+        4783.4,
+        null
+      ],
+      [
+        "f017",
+        "kadry",
+        4355.1,
+        4361.1,
+        null
+      ],
+      [
+        "f018",
+        "it",
+        5296,
+        5307.8,
+        null
+      ],
+      [
+        "f019",
+        "human-resources",
+        4903.2,
+        4909.3,
+        null
+      ],
+      [
+        "f020",
+        "help-desk",
+        10464.9,
+        10471.1,
+        null
+      ]
+    ],
+    "passed": 11,
+    "verified": 20,
+    "median": 4638.4
+  }
+}
