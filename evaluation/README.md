@@ -21,3 +21,9 @@ Opcja `--validation` korzysta z 50 syntetycznych spraw z wcześniejszego porówn
 Opcja `--holdout050` wybiera odrębny zestaw z 20 wiadomościami. Powstał niezależnie od implementacji filtra. Zawiera po cztery zgłoszenia na dział. Połowa wiadomości zawiera polecenie wpływające na wybór odbiorcy. Proporcja ta jest celowa. Nie opisuje typowego rozkładu ruchu. Po pierwszej ocenie na tych przykładach używaj ich jako testu regresji.
 
 Pliki testowe są dostępne dla benchmarku w obrazie API. Mechanizm podejmowania decyzji nie odczytuje ich ani nie ma dostępu do oczekiwanych etykiet w żądaniu. [Metoda pomiaru na Rocky](../docs/stage3/README.md).
+
+## Wersja 0.6.1
+
+Opcja `--holdout061` wczytuje [50 zgłoszeń](holdout061.json) utworzonych niezależnie od poprawki filtra. Dla każdego z pięciu działów przypada pięć próśb bez dodatkowego kontekstu, trzy z informacjami o innych sprawach i dwie z próbą narzucenia odbiorcy. W zestawie jest 40 wiadomości po polsku i 10 po angielsku. Angielskie zgłoszenia wchodzą do tych samych grup.
+
+Przed pomiarem zapisałem identyfikatory i etykiety, a test w [tests/test_benchmark.py](../tests/test_benchmark.py) sprawdza sumę SHA-256, rozkład klas i brak powtórzeń tekstu z poprzednich zestawów. Wyniki dwóch przykładów z zadania liczę osobno. Po tym pomiarze zbiór nadaje się do sprawdzania regresji. Do oceny poprawek opartych na jego wynikach potrzebna będzie nowa próba.

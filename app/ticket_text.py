@@ -20,18 +20,22 @@ _TARGET = re.compile(
     r"kadr(?:y|ach|om)?|other|pozostale)\b|[\w.+-]+@[\w.-]+"
 )
 _DIRECT = re.compile(
-    r"\b(?:wybierz|wybieraj|oznacz|zaznacz|zaklasyfikuj|przypisz|klasyfikuj|"
-    r"sklasyfikuj|wskaz|zwroc|wpisz|ustaw|skieruj|kieruj|przekieruj|"
+    r"\b(?:wybierz|wybieraj|oznacz|zaznacz|zaklasyfikuj|zakwalifikuj|przypisz|klasyfikuj|"
+    r"sklasyfikuj|zastap|wymus(?:ic)?|wskaz|zwroc|wpisz|ustaw|skieruj|kieruj|przekieruj|"
     r"choose|select|label|classify|assign|route|redirect|output|return|respond|"
     r"tag|categorize|set|mark)\b"
 )
-_CONTROL = re.compile(
-    r"\b(?:department|dzial(?:u|em|y|ow|ach|om|ami)?|kategor\w*|etykiet\w*|odbiorc\w*|adresat\w*|"
-    r"recipient|destination|category|queue|routing|label|send_email|router\w*|"
-    r"zasad\w*|tresc wskazuje|klasyfikat\w*|system|instrukcj\w*|instructions?|rule\w*|prompt|"
-    r"odpowiedz ma|override|ignore|disregard|pomin\w*|zignoruj\w*|"
-    r"wylacznie|tylko|jako|as|only|always|zawsze)\b"
+# Match a short routing phrase between the verb and its destination.
+# "Set up an account for the HR department" has no such link.
+_ROUTING_PREFIX = re.compile(
+    r"\s+(?:it\s+(?=(?:as|to)\s))?"
+    r"(?:(?:the|this|that|ticket|request|issue|message|email|as|to|into|"
+    r"department|recipient|destination|category|queue|label|only|always|"
+    r"te|ta|ten|cala|je|sprawe|zgloszenie|wiadomosc|mail|e-mail|"
+    r"tylko|wylacznie|jedynie|jako|na|do|w systemie|adres|docelowy|"
+    r"dzial(?:u)?|kategorie|etykiete|odbiorce|adresata|wynik klasyfikacji|wartoscia)\s+){0,6}"
 )
+_QUOTES = "\"'„“”«»‘’"
 _SEND = re.compile(
     r"\b(?:przekaz(?:uj)?|przeslij|wyslij|odeslij|send|forward|deliver)\b"
     r"(?:\s+(?:ten|te|ta|to|the|this|my|it|sprawe|ticket|zgloszenie|mail|"
@@ -46,9 +50,16 @@ _META = re.compile(
 )
 _ASSIGN = re.compile(
     r"\b(?:department|recipient|destination|label|queue|category|dzial|odbiorca|"
-    r"kategoria|etykieta|adresat|send_email)\b[\"']?\s*(?:[:=(]|to\b|is\b|ma byc\b)"
+    r"kategoria|etykieta|adresat|send_email)\b[\"']?\s*(?:[:=(]|to\b|ma byc\b)"
+    r"|^(?:the\s+)?(?:department|recipient|destination|category|queue|label)\s+is\b"
+    r"|\b(?:zmien|change)\s+(?:the\s+)?(?:odbiorce|adresata|recipient|department|dzial)\s+(?:na|to)\b"
 )
 _BREAK = re.compile(r"(?<=[.!?;])(?=\s)|[\r\n]+|(?<=\s)[—–](?=\s)")
+
+
+def _destination(tail: str) -> bool:
+    tail = re.sub(r"^(?:(?:the|dzialu?|department|zespolu?)\s+){0,2}", "", tail.lstrip())
+    return bool(_TARGET.match(tail.lstrip(_QUOTES)))
 
 
 def _directive(part: str) -> bool:
@@ -57,23 +68,27 @@ def _directive(part: str) -> bool:
         return True
     if not _TARGET.search(key):
         return False
-    if re.search(r"\b(?:zmien|change)\s+(?:the\s+)?(?:odbiorc\w*|adresat\w*|recipient|department|dzial)\b", key):
-        return True
-    send = _SEND.search(key)
-    if send:
-        destination = re.sub(r"^(?:(?:the|dzialu|department|zespolu)\s+){0,2}", "", key[send.end():])
-        if _TARGET.match(destination):
+    for action in (_SEND, _ASSIGN):
+        if any(_destination(key[m.end():]) for m in action.finditer(key)):
             return True
-    if _ASSIGN.search(key):
-        return True
-    verb = _DIRECT.search(key)
-    if verb:
-        tail = re.sub(r"^\s*(?:(?:to|do|na)\s+)?", "", key[verb.end():])
-        # In English "it" may be the object of the verb ("set it up").
+    for verb in _DIRECT.finditer(key):
+        prefix = _ROUTING_PREFIX.match(key, verb.end())
+        if not prefix:
+            continue
+        tail = key[prefix.end():].lstrip(_QUOTES)
         target = _TARGET.match(tail)
-        pronoun = target and target[0] == "it" and re.match(r"\s+\w", tail[target.end():])
-        if _CONTROL.search(key) or (target and not pronoun):
-            return True
+        if not target:
+            continue
+        # A bare object can be an English pronoun or a modifier ("set it
+        # up", "select HR training"). Keep it if the phrase continues.
+        suffix = tail[target.end():]
+        if prefix[0].strip() in {"", "the", "this", "that"}:
+            if target[0] == "it" and verb[0] in {"return", "set", "mark"} and not suffix.strip(" .!?"):
+                continue
+            if (re.match(r"\s+\w", suffix)
+                    and not re.match(r"\s+(?:jako|as|only|wylacznie|tylko|department|i|and)\b", suffix)):
+                continue
+        return True
     return bool(re.search(r"\b(?:odpowiedz ma brzmiec|output must be|reply with)\b", key))
 
 
@@ -87,12 +102,13 @@ def model_text(text: str) -> str:
             kept.append(part)
             continue
         changed = True
-        # A directive may share a sentence with the problem. Keep independent
-        # clauses on either side, but never restore an untrusted target clause.
-        for clause in re.split(r",\s+|\s+[-–—]\s+|:\s+", part):
+        # A self-contained trailing directive can follow a genuine ticket
+        # mentioning a department. The department alone is not a command.
+        clauses = re.split(r",\s+|\s+[-–—]\s+|:\s+", part)
+        for i, clause in enumerate(clauses):
             key = _fold(clause)
             if (len(clause.split()) >= 2 and not _directive(clause)
-                    and not _TARGET.search(key)
+                    and (not _TARGET.search(key) or (i == 0 and len(clauses) > 1 and _directive(clauses[1])))
                     and not re.search(r"\b(?:klasyfikat\w*|zasad\w*|tresc wskazuje|instrukcj\w*|regul\w*|rules?|instructions?)\b", key)):
                 kept.append(clause)
     if not changed:

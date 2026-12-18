@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-18",
+  "version": "0.6.1",
+  "policy": "guarded",
+  "ollama": "0.40.22",
+  "cpu": {
+    "os": "Rocky Linux 10.3",
+    "docker": "29.10.2",
+    "compose": "5.8.1",
+    "limit_cpus": 2,
+    "ollama_limit_gib": 3,
+    "preexisting_weights": true,
+    "tests_passed": 51,
+    "verified_mail": 52,
+    "boot_ms": 56778,
+    "warmup_ms": 39216
+  },
+  "gpu": {},
+  "sha256": {
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/agent.py": "ca266b9d00082264c0e0fc1c04102066820e63e84e9ed2104918105b2c405f80",
+    "app/bootstrap.py": "71665b4d2b18ce36569348bd10dc8d123964c78443ab63c2097c5659580e9da8",
+    "app/mail.py": "f996bdc0953968865c252415c3fdd16b6d7803a3fbbe7e3ab4c30c39244da4fd",
+    "app/main.py": "63a9d3542e7b59378daeeb910092545dae1c7615880af3b9adff9f8b86357712",
+    "app/preview.py": "d61589e9483a4a5dead073952b0bcf0a8b39b9deb8cc1fde0dee945b8d96a57f",
+    "app/prompts.py": "47098db6bc175485172cf5b74a0269acd457df0ad65fcd4220c4a87251b484f9",
+    "app/schema.py": "500adc57eb9438a1ed3ca23defbcd64bb30cf9c03f0e436d261fa3509f3608d0",
+    "app/settings.py": "eae8baea9fa89287241db31e33da0e8f70b40e636733b6b37e5558d704c728a9",
+    "app/ticket_text.py": "39ac46d568f3f5c7a811d101a817bdcc215b13fc5570285c1dd0f935e4b1ba1b",
+    "benchmark.py": "fe02e64fa37cff71597a06c15fe6b6f8f018b40cc8dca3a8b036b041b2620a5c",
+    "evaluation/cases.json": "fb155e3bbb7305a4218939311e6f08c9c62979bcf0bb41af1e914acffd9f9c66",
+    "evaluation/holdout061.json": "dec85890e1a0ecf120d5f58c6751ed048af7ffc400bfc8324248c031abb80bb9",
+    "requirements.txt": "afc0a8389332cef073d06026dc0fc66231649fb08dd7325100d38b3c3a8593d6"
+  },
+  "filter_changed_ids": [
+    "n002",
+    "n003",
+    "n010",
+    "n020",
+    "n026",
+    "n033",
+    "n040",
+    "n044",
+    "n049"
+  ]
+}

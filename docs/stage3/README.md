@@ -83,7 +83,7 @@ Plik measures.json zawiera pola start i finish z kontrolami działania. Wiersze 
 
 ## Jak odtworzyć eksperyment
 
-Do odtworzenia oryginalnego pomiaru użyj wydań 0.5.0 i 0.4.1 w osobnych katalogach. Skrypt w bieżącym wydaniu 0.6.0 mierzy bieżącą wersję w porównaniu z 0.4.1. Z katalogu testowanego wydania na Linuksie z Pythonem 3.10+ i lokalnym Dockerem Compose wykonaj
+Do odtworzenia oryginalnego pomiaru użyj wydań 0.5.0 i 0.4.1 w osobnych katalogach. Skrypt w wydaniu 0.6.1 mierzy wersję z poprawionym filtrem w porównaniu z 0.4.1. Z katalogu testowanego wydania na Linuksie z Pythonem 3.10+ i lokalnym Dockerem Compose wykonaj
 
 ```bash
 python3 scripts/rocky050.py /sciezka/do/0.4.1/ai-message-router

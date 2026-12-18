@@ -1,4 +1,4 @@
-"""One isolated A/B test. Run on a Linux host with Docker Compose, from 0.6.0.
+"""One isolated A/B test. Run on a Linux host with Docker Compose, from 0.6.1.
 Usage: python3 scripts/rocky050.py /path/to/0.4.1
 Requires unused port 18741/18742, no .env, disposable project, Internet for weights.
 """
@@ -58,7 +58,7 @@ for case in json.load(sys.stdin):
 """
 def test():
     start=time.monotonic()
-    if version=='0.6.0':
+    if version=='0.6.1':
         dc('up','-d',limit=1800)
     else:
         dc('up','-d','--build',limit=1800)
@@ -118,7 +118,7 @@ if __name__=='__main__':
     out.mkdir(parents=True)
     print('PROJECT',project,flush=True)
     try:
-        for version,root in [('0.6.0',base),('0.4.1',old)]:
+        for version,root in [('0.6.1',base),('0.4.1',old)]:
             low=available()
             cmd=['docker','compose','-p',project,'-f',str(root/'docker-compose.yml')]
             dc('config','-q')

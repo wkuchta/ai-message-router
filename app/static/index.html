@@ -64,7 +64,7 @@
   <section id="router" aria-labelledby="heading">
     <div class="intro">
       <div>
-        <div class="line"><h1 id="heading">AI Message Router</h1><span class="version">v0.6.0</span></div>
+        <div class="line"><h1 id="heading">AI Message Router</h1><span class="version">v0.6.1</span></div>
         <p id="subtitle">Wyślij zgłoszenie i zobacz, do którego działu skieruje je lokalny model AI.</p>
       </div>
       <button id="how" class="quiet link"><svg><use href="#i-info"/></svg>Jak to działa?</button>
@@ -129,9 +129,15 @@
   </section>
   <section id="wyniki" hidden aria-labelledby="statsHeading">
     <div class="intro">
-      <div><h1 id="statsHeading">Wyniki testów</h1><p>Qwen3 na Rocky Linux i RTX 4070 · wersja 0.5.0 · 17 grudnia 2026 r.</p></div>
+      <div><h1 id="statsHeading">Wyniki testów</h1><p>Qwen3 · wersja 0.6.1 · 18 grudnia 2026 r.</p></div>
       <a class="quiet link" href="#router">Wróć do routera<svg><use href="#i-arrow"/></svg></a>
     </div>
+    <div class="finding" id="currentResults">
+      <svg aria-hidden="true"><use href="#i-check"/></svg>
+      <div><h2>Qwen3 1,7B na CPU · 37/50 nowych zgłoszeń</h2>
+      <p>Poprawnie obsłużone sprawy bez wymuszenia odbiorcy to 30/40, a z próbą wymuszenia 7/10. Mediana czasu API wyniosła 9,24 s. Mailpit potwierdził 50/50 dostaw. Dwa przykłady z zadania oceniliśmy osobno (2/2).</p></div>
+    </div>
+    <div class="intro"><div><h2>Archiwum · wersja 0.5.0</h2><p>17 grudnia 2026 r. · Inne zestawy zgłoszeń i wcześniejsza wersja filtra.</p></div></div>
     <div class="finding">
       <svg aria-hidden="true"><use href="#i-chip"/></svg>
       <div><h2>Na RTX 4070 wybraliśmy Qwen3 8B</h2>

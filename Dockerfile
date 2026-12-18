@@ -4,7 +4,7 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY app/ ./app/
-COPY evaluation/cases.json evaluation/fresh.json evaluation/unseen.json evaluation/validation.json evaluation/holdout050.json ./evaluation/
+COPY evaluation/cases.json evaluation/fresh.json evaluation/unseen.json evaluation/validation.json evaluation/holdout050.json evaluation/holdout061.json ./evaluation/
 COPY benchmark.py .
 COPY tests/ ./tests/
 # A checkout with umask 077 must also be readable by the runtime user.

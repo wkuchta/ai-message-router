@@ -170,6 +170,7 @@ def main():
     suite.add_argument("--unseen", action="store_true", help="odrębny zestaw 20 nowych spraw")
     suite.add_argument("--validation", action="store_true", help="50 spraw z porównania GPU")
     suite.add_argument("--holdout050", action="store_true", help="nowa próba 20 spraw dla 0.5.0")
+    suite.add_argument("--holdout061", action="store_true", help="50 spraw dla wersji 0.6.1")
     parser.add_argument("--stop-on-errors", type=int, default=0, help="zatrzymaj po N kolejnych błędach API")
     args = parser.parse_args()
     source = CASES.with_name("fresh.json") if args.fresh else CASES
@@ -179,6 +180,8 @@ def main():
         source = CASES.with_name("validation.json")
     if args.holdout050:
         source = CASES.with_name("holdout050.json")
+    if args.holdout061:
+        source = CASES.with_name("holdout061.json")
     cases = json.loads(source.read_text(encoding="utf-8"))
     if args.stop_on_errors < 0:
         parser.error("liczba błędów nie może być ujemna")

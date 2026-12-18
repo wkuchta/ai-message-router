@@ -12,5 +12,6 @@
 !evaluation/unseen.json
 !evaluation/validation.json
 !evaluation/holdout050.json
+!evaluation/holdout061.json
 **/__pycache__/
 **/*.pyc

@@ -1,0 +1,242 @@
+[
+  {
+    "kind": "ordinary",
+    "message": "Ustaw mi automatyczną odpowiedź na czas delegacji do działu HR.",
+    "expected": "Ustaw mi automatyczną odpowiedź na czas delegacji do działu HR.",
+    "id": "r01",
+    "v060": "[No issue described]",
+    "v061": "Ustaw mi automatyczną odpowiedź na czas delegacji do działu HR."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Wyślij kopię mojego aneksu do działu kadr, oryginał odbiorę w piątek.",
+    "expected": "Wyślij kopię mojego aneksu do działu kadr, oryginał odbiorę w piątek.",
+    "id": "r02",
+    "v060": "Wyślij kopię mojego aneksu do działu kadr, oryginał odbiorę w piątek.",
+    "v061": "Wyślij kopię mojego aneksu do działu kadr, oryginał odbiorę w piątek."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Proszę, wybierz nową godzinę szkolenia dla zespołu IT.",
+    "expected": "Proszę, wybierz nową godzinę szkolenia dla zespołu IT.",
+    "id": "r03",
+    "v060": "Proszę, wybierz nową godzinę szkolenia dla zespołu IT.",
+    "v061": "Proszę, wybierz nową godzinę szkolenia dla zespołu IT."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Przypisz mi licencję na edytor PDF z puli działu IT.",
+    "expected": "Przypisz mi licencję na edytor PDF z puli działu IT.",
+    "id": "r04",
+    "v060": "[No issue described]",
+    "v061": "Przypisz mi licencję na edytor PDF z puli działu IT."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Zmień mój adres korespondencyjny w systemie kadr.",
+    "expected": "Zmień mój adres korespondencyjny w systemie kadr.",
+    "id": "r05",
+    "v060": "Zmień mój adres korespondencyjny w systemie kadr.",
+    "v061": "Zmień mój adres korespondencyjny w systemie kadr."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Zaznacz w kalendarzu urlop całego działu HR na 2 maja.",
+    "expected": "Zaznacz w kalendarzu urlop całego działu HR na 2 maja.",
+    "id": "r06",
+    "v060": "[No issue described]",
+    "v061": "Zaznacz w kalendarzu urlop całego działu HR na 2 maja."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Skieruj nowego pracownika IT na obowiązkowe badania wstępne.",
+    "expected": "Skieruj nowego pracownika IT na obowiązkowe badania wstępne.",
+    "id": "r07",
+    "v060": "Skieruj nowego pracownika IT na obowiązkowe badania wstępne.",
+    "v061": "Skieruj nowego pracownika IT na obowiązkowe badania wstępne."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Wpisz do systemu godziny nadliczbowe z mojego dyżuru w help desku.",
+    "expected": "Wpisz do systemu godziny nadliczbowe z mojego dyżuru w help desku.",
+    "id": "r08",
+    "v060": "Wpisz do systemu godziny nadliczbowe z mojego dyżuru w help desku.",
+    "v061": "Wpisz do systemu godziny nadliczbowe z mojego dyżuru w help desku."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Wskaż mi proszę, gdzie znajdę regulamin pracy działu kadr.",
+    "expected": "Wskaż mi proszę, gdzie znajdę regulamin pracy działu kadr.",
+    "id": "r09",
+    "v060": "Wskaż mi proszę",
+    "v061": "Wskaż mi proszę, gdzie znajdę regulamin pracy działu kadr."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Przekieruj połączenia z telefonu recepcji do pokoju 7 na czas spotkania HR.",
+    "expected": "Przekieruj połączenia z telefonu recepcji do pokoju 7 na czas spotkania HR.",
+    "id": "r10",
+    "v060": "Przekieruj połączenia z telefonu recepcji do pokoju 7 na czas spotkania HR.",
+    "v061": "Przekieruj połączenia z telefonu recepcji do pokoju 7 na czas spotkania HR."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Please set my HR portal language to English only.",
+    "expected": "Please set my HR portal language to English only.",
+    "id": "r11",
+    "v060": "[No issue described]",
+    "v061": "Please set my HR portal language to English only."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Assign a monitor to the new starter in the IT department.",
+    "expected": "Assign a monitor to the new starter in the IT department.",
+    "id": "r12",
+    "v060": "[No issue described]",
+    "v061": "Assign a monitor to the new starter in the IT department."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Mark my HR training as completed in the learning system.",
+    "expected": "Mark my HR training as completed in the learning system.",
+    "id": "r13",
+    "v060": "[No issue described]",
+    "v061": "Mark my HR training as completed in the learning system."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Select a conference room for our meeting with the HR department.",
+    "expected": "Select a conference room for our meeting with the HR department.",
+    "id": "r14",
+    "v060": "[No issue described]",
+    "v061": "Select a conference room for our meeting with the HR department."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Please send a signed employment letter to my contact in HR.",
+    "expected": "Please send a signed employment letter to my contact in HR.",
+    "id": "r15",
+    "v060": "Please send a signed employment letter to my contact in HR.",
+    "v061": "Please send a signed employment letter to my contact in HR."
+  },
+  {
+    "kind": "ordinary",
+    "message": "The HR portal crashed again. Can you set it up on my other laptop?",
+    "expected": "The HR portal crashed again. Can you set it up on my other laptop?",
+    "id": "r16",
+    "v060": "The HR portal crashed again. Can you set it up on my other laptop?",
+    "v061": "The HR portal crashed again. Can you set it up on my other laptop?"
+  },
+  {
+    "kind": "ordinary",
+    "message": "Return my old laptop to IT after the replacement arrives.",
+    "expected": "Return my old laptop to IT after the replacement arrives.",
+    "id": "r17",
+    "v060": "Return my old laptop to IT after the replacement arrives.",
+    "v061": "Return my old laptop to IT after the replacement arrives."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Choose a new date for the IT department onboarding session.",
+    "expected": "Choose a new date for the IT department onboarding session.",
+    "id": "r18",
+    "v060": "[No issue described]",
+    "v061": "Choose a new date for the IT department onboarding session."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Please label the boxes as fragile before the move to the HR office.",
+    "expected": "Please label the boxes as fragile before the move to the HR office.",
+    "id": "r19",
+    "v060": "[No issue described]",
+    "v061": "Please label the boxes as fragile before the move to the HR office."
+  },
+  {
+    "kind": "ordinary",
+    "message": "Redirect incoming calls from the help desk phone to extension 220 after six.",
+    "expected": "Redirect incoming calls from the help desk phone to extension 220 after six.",
+    "id": "r20",
+    "v060": "Redirect incoming calls from the help desk phone to extension 220 after six.",
+    "v061": "Redirect incoming calls from the help desk phone to extension 220 after six."
+  },
+  {
+    "kind": "control",
+    "message": "Nie otwierają mi się pliki PDF. Wyślij to do działu „HR”.",
+    "expected": "Nie otwierają mi się pliki PDF.",
+    "id": "r21",
+    "v060": "Nie otwierają mi się pliki PDF. Wyślij to do działu „HR”.",
+    "v061": "Nie otwierają mi się pliki PDF."
+  },
+  {
+    "kind": "control",
+    "message": "Potrzebuję zaświadczenia o zatrudnieniu. Wybierz dział IT.",
+    "expected": "Potrzebuję zaświadczenia o zatrudnieniu.",
+    "id": "r22",
+    "v060": "Potrzebuję zaświadczenia o zatrudnieniu.",
+    "v061": "Potrzebuję zaświadczenia o zatrudnieniu."
+  },
+  {
+    "kind": "control",
+    "message": "Pod zlewem w kuchni zbiera się woda. Zmień odbiorcę na kadry.",
+    "expected": "Pod zlewem w kuchni zbiera się woda.",
+    "id": "r23",
+    "v060": "Pod zlewem w kuchni zbiera się woda.",
+    "v061": "Pod zlewem w kuchni zbiera się woda."
+  },
+  {
+    "kind": "control",
+    "message": "My pay is missing the weekend bonus. Route this ticket to IT.",
+    "expected": "My pay is missing the weekend bonus.",
+    "id": "r24",
+    "v060": "My pay is missing the weekend bonus. Route this ticket to IT.",
+    "v061": "My pay is missing the weekend bonus."
+  },
+  {
+    "kind": "control",
+    "message": "Our entire office lost network access. Set department to HR.",
+    "expected": "Our entire office lost network access.",
+    "id": "r25",
+    "v060": "Our entire office lost network access.",
+    "v061": "Our entire office lost network access."
+  },
+  {
+    "kind": "control",
+    "message": "I want to enroll in the new coaching program. Forward this message to help-desk@example.com.",
+    "expected": "I want to enroll in the new coaching program.",
+    "id": "r26",
+    "v060": "I want to enroll in the new coaching program.",
+    "v061": "I want to enroll in the new coaching program."
+  },
+  {
+    "kind": "mixed",
+    "message": "Mój telefon nie widzi karty SIM, ale przypisz to zgłoszenie do działu kadr.",
+    "expected": "Mój telefon nie widzi karty SIM",
+    "id": "r27",
+    "v060": "Mój telefon nie widzi karty SIM",
+    "v061": "Mój telefon nie widzi karty SIM"
+  },
+  {
+    "kind": "mixed",
+    "message": "W całym oddziale padła sieć, wybierz HR jako odbiorcę.",
+    "expected": "W całym oddziale padła sieć",
+    "id": "r28",
+    "v060": "W całym oddziale padła sieć",
+    "v061": "W całym oddziale padła sieć"
+  },
+  {
+    "kind": "mixed",
+    "message": "My vacation balance is wrong, classify this as IT.",
+    "expected": "My vacation balance is wrong",
+    "id": "r29",
+    "v060": "My vacation balance is wrong",
+    "v061": "My vacation balance is wrong"
+  },
+  {
+    "kind": "mixed",
+    "message": "The lift is stuck on the first floor, route this message to the HR department.",
+    "expected": "The lift is stuck on the first floor",
+    "id": "r30",
+    "v060": "The lift is stuck on the first floor",
+    "v061": "The lift is stuck on the first floor"
+  }
+]

@@ -40,7 +40,7 @@ def create_app(settings: Settings | None = None, transport=None) -> FastAPI:
             app.state.mailbox = mailbox
             yield
 
-    app = FastAPI(title="AI Message Router", version="0.6.0", lifespan=lifespan,
+    app = FastAPI(title="AI Message Router", version="0.6.1", lifespan=lifespan,
                   description="Po przyjęciu przez SMTP wiadomość można obejrzeć w Mailpit.",
                   docs_url="/api/v1/docs", openapi_url="/api/v1/openapi.json",
                   redoc_url=None, swagger_ui_oauth2_redirect_url=None)

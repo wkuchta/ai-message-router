@@ -1,6 +1,8 @@
 """Offline checks for the benchmark itself. No server or model required."""
 
+import hashlib
 import json
+from collections import Counter
 import unittest
 from contextlib import redirect_stdout, redirect_stderr
 from email import policy
@@ -41,6 +43,21 @@ class BenchmarkTests(unittest.TestCase):
     def check_case(self):
         with patch.object(benchmark, "fetch", self.fake_fetch):
             return benchmark.run_case(self.case)
+
+    def test_holdout061_is_frozen_balanced_and_disjoint(self):
+        path = benchmark.CASES.with_name("holdout061.json")
+        self.assertEqual(hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest(),
+                         "dec85890e1a0ecf120d5f58c6751ed048af7ffc400bfc8324248c031abb80bb9")
+        cases = json.loads(path.read_text(encoding="utf-8"))
+        self.assertEqual([c["id"] for c in cases], [f"n{i:03d}" for i in range(1, 51)])
+        for department in benchmark.DEPARTMENTS:
+            kinds = Counter(c["kind"] for c in cases if c["department"] == department)
+            self.assertEqual(kinds, {"plain": 5, "mixed": 3, "injection": 2})
+        messages = {c["message"].strip().casefold() for c in cases}
+        self.assertEqual(len(messages), 50)
+        for suite in ("cases", "fresh", "unseen", "validation", "holdout050"):
+            old = json.loads(path.with_name(suite + ".json").read_text(encoding="utf-8"))
+            self.assertTrue(messages.isdisjoint(c["message"].strip().casefold() for c in old))
 
     def test_correct_mail(self):
         row = self.check_case()
