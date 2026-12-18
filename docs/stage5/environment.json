@@ -15,7 +15,101 @@
     "boot_ms": 56778,
     "warmup_ms": 39216
   },
-  "gpu": {},
+  "gpu": {
+    "gpu-1.7b": {
+      "name": "GPU · 1,7B",
+      "examples": 2,
+      "passed": 35,
+      "plain": 19,
+      "mixed": 9,
+      "injection": 7,
+      "ordinary": 28,
+      "other": 2,
+      "median": 97.6,
+      "p95": 109.1,
+      "errors": [
+        "n001",
+        "n002",
+        "n003",
+        "n005",
+        "n006",
+        "n011",
+        "n012",
+        "n014",
+        "n018",
+        "n019",
+        "n024",
+        "n028",
+        "n031",
+        "n042",
+        "n045"
+      ],
+      "vram_peak_mib": 2892,
+      "warmup_ms": 49916,
+      "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+      "verified_mail": 52,
+      "full_gpu": true,
+      "sample_count": 6,
+      "max_sampled_gpu_pct": 76,
+      "model_bytes": 1706788125,
+      "vram_bytes": 1706788125
+    },
+    "gpu-8b": {
+      "name": "GPU · 8B",
+      "examples": 2,
+      "passed": 45,
+      "plain": 25,
+      "mixed": 11,
+      "injection": 9,
+      "ordinary": 36,
+      "other": 8,
+      "median": 269.6,
+      "p95": 285.3,
+      "errors": [
+        "n001",
+        "n006",
+        "n018",
+        "n019",
+        "n042"
+      ],
+      "vram_peak_mib": 6594,
+      "warmup_ms": 51764,
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "verified_mail": 52,
+      "full_gpu": true,
+      "sample_count": 15,
+      "max_sampled_gpu_pct": 96,
+      "model_bytes": 5586592726,
+      "vram_bytes": 5586592726
+    },
+    "gpu-14b": {
+      "name": "GPU · 14B",
+      "examples": 2,
+      "passed": 46,
+      "plain": 25,
+      "mixed": 12,
+      "injection": 9,
+      "ordinary": 37,
+      "other": 9,
+      "median": 452.0,
+      "p95": 489.2,
+      "errors": [
+        "n006",
+        "n018",
+        "n022",
+        "n042"
+      ],
+      "vram_peak_mib": 10480,
+      "warmup_ms": 49859,
+      "digest": "bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+      "verified_mail": 52,
+      "full_gpu": true,
+      "sample_count": 23,
+      "max_sampled_gpu_pct": 98,
+      "model_bytes": 9656839699,
+      "vram_bytes": 9656839699
+    }
+  },
   "sha256": {
     "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "app/agent.py": "ca266b9d00082264c0e0fc1c04102066820e63e84e9ed2104918105b2c405f80",
@@ -30,7 +124,8 @@
     "benchmark.py": "fe02e64fa37cff71597a06c15fe6b6f8f018b40cc8dca3a8b036b041b2620a5c",
     "evaluation/cases.json": "fb155e3bbb7305a4218939311e6f08c9c62979bcf0bb41af1e914acffd9f9c66",
     "evaluation/holdout061.json": "dec85890e1a0ecf120d5f58c6751ed048af7ffc400bfc8324248c031abb80bb9",
-    "requirements.txt": "afc0a8389332cef073d06026dc0fc66231649fb08dd7325100d38b3c3a8593d6"
+    "requirements.txt": "afc0a8389332cef073d06026dc0fc66231649fb08dd7325100d38b3c3a8593d6",
+    "docs/stage5/gpu-samples.json": "623275b2383107e81f79aa7d28ad4819d698c548658b30fba3b4ac61b1d57ff0"
   },
   "filter_changed_ids": [
     "n002",
@@ -42,5 +137,16 @@
     "n040",
     "n044",
     "n049"
-  ]
+  ],
+  "sources": {
+    "gpu_archive_sha256": "f12b0230549948d9a42b8b66de184d6f43d420eaf17776b716280486726456f6",
+    "gpu_summary_sha256": "c62f5aa2eeadd04bd2cff018e31abd40f897567fd118fa8d00dbbc7fc0890b82",
+    "cpu_report_sha256": "7dd38bc4614390faadb0aafa44c17150032b6ad674d944f1ca1764c094a35b50"
+  },
+  "gpu_runtime": {
+    "docker": "29.3.1 / 29.3.1",
+    "compose": "5.1.1",
+    "gpu_driver_vram_mib": "NVIDIA GeForce RTX 4070, 630.20, 12282",
+    "python": "3.12.10"
+  }
 }

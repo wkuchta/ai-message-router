@@ -47,8 +47,11 @@ W panelu wybierz **Komputer → Wyślij zgłoszenie → Podgląd maila**. Wiadom
 | Qwen3 | Trafienia | Proste | Z kontekstem | Próby wymuszenia | Mediana API | P95 API | Przykłady |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | CPU · 1,7B | **37/50** | 21/25 | 9/15 | 7/10 | 9,24 s | 12,28 s | 2/2 |
+| GPU · 1,7B | **35/50** | 19/25 | 9/15 | 7/10 | 97,6 ms | 109,1 ms | 2/2 |
+| GPU · 8B | **45/50** | 25/25 | 11/15 | 9/10 | 269,6 ms | 285,3 ms | 2/2 |
+| GPU · 14B | **46/50** | 25/25 | 12/15 | 9/10 | 452,0 ms | 489,2 ms | 2/2 |
 
-Na Rocky Linux Mailpit potwierdził dostawę wszystkich 52 wiadomości, w tym dwóch przykładów z zadania. Siedem z 13 pomyłek dotyczyło kategorii `other`. Wyniki GPU poniżej pochodzą z wcześniejszego pomiaru na innym zestawie. [Jednostronicowy raport PDF](docs/stage5/AI-Message-Router-CPU-GPU-0.6.1.pdf)
+Mailpit potwierdził **208/208 dostaw**. Każda konfiguracja obsłużyła 50 zgłoszeń i 2 przykłady z zadania. Na wszystkich czterech konfiguracjach przykłady trafiły do właściwych działów. Pomyłki w pozostałych sprawach dotyczyły wyłącznie wyboru odbiorcy. [Raport PDF](docs/stage5/AI-Message-Router-CPU-GPU-0.6.1.pdf)
 
 **Ograniczenia.** To mała próba syntetyczna. Wynik dotyczy całej aplikacji, w tym filtra. Pojedyncza pomyłka zmienia wynik grupy 10 prób wymuszenia o 10 punktów procentowych. Lista dozwolonych adresów ogranicza możliwe cele wysyłki, ale model może wybrać niewłaściwy dział. Poufna korespondencja wymagałaby niezależnej kontroli odbiorcy przed wysyłką.
 
@@ -56,9 +59,11 @@ Na Rocky Linux Mailpit potwierdził dostawę wszystkich 52 wiadomości, w tym dw
 
 ### Skąd wybór modeli?
 
-Na CPU wybrałem Qwen3 1,7B dla kontenera Ollamy z limitem 2 CPU i 3 GiB RAM. W [teście na RTX 4070 z 17 grudnia 2026 r.](docs/stage4/README.md) modele 8B i 14B uzyskały po 18/20. Dla 8B mediana czasu odpowiedzi była o 41% niższa, a maksymalny odczyt zajętości pamięci karty w całej serii był niższy o 3,8 GiB. Dlatego domyślny wariant NVIDIA używa 8B.
+Na serwerze demonstracyjnym Ollama ma do dyspozycji 2 CPU i 3 GiB RAM. Mieści się w tym limicie Qwen3 1,7B. W tym wariancie 7 z 13 pomyłek dotyczyło kategorii `other`.
 
-W zakładce **Wyniki testów** wybierz **Porównaj decyzje dla 20 spraw → Blokada konta**. Możesz porównać cztery decyzje bez wysyłania zgłoszenia. Porównanie dla 20 spraw pochodzi z wersji 0.5.0. Od tego czasu zmieniły się zarówno filtr, jak i skład próby, więc różnicy wyników nie można przypisać samej poprawce.
+Na RTX 4070 najwyższy wynik uzyskał **14B (46/50)**. Jako domyślny wariant GPU wybrałem **8B (45/50)**. Przy jednym trafieniu mniej mediana czasu API była niższa o 40% (269,6 zamiast 452,0 ms), a najwyższy odczyt zajętości pamięci całej karty był mniejszy o 3,8 GiB. Modele wskazały różne działy w trzech sprawach. Dwie poprawnie rozpoznał 14B, jedną 8B. To pojedynczy przebieg na małej próbie.
+
+W zakładce **Wyniki testów** znajdziesz porównanie czterech konfiguracji oraz oddzielne archiwum wersji 0.5.0. Plik [docs/CPU-GPU.html](docs/CPU-GPU.html) pozwala przejrzeć poszczególne decyzje dla 50 spraw w przeglądarce bez połączenia z serwerem.
 
 ## Opcjonalny wariant NVIDIA
 

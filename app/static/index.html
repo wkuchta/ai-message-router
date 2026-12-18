@@ -132,17 +132,48 @@
       <div><h1 id="statsHeading">Wyniki testów</h1><p>Qwen3 · wersja 0.6.1 · 18 grudnia 2026 r.</p></div>
       <a class="quiet link" href="#router">Wróć do routera<svg><use href="#i-arrow"/></svg></a>
     </div>
-    <div class="finding" id="currentResults">
-      <svg aria-hidden="true"><use href="#i-check"/></svg>
-      <div><h2>Qwen3 1,7B na CPU · 37/50 nowych zgłoszeń</h2>
-      <p>Poprawnie obsłużone sprawy bez wymuszenia odbiorcy to 30/40, a z próbą wymuszenia 7/10. Mediana czasu API wyniosła 9,24 s. Mailpit potwierdził 50/50 dostaw. Dwa przykłady z zadania oceniliśmy osobno (2/2).</p></div>
-    </div>
+    <section id="currentResults" aria-labelledby="modelChoice">
+      <div class="finding">
+        <svg aria-hidden="true"><use href="#i-chip"/></svg>
+        <div><h2 id="modelChoice">Na RTX 4070 wybraliśmy Qwen3 8B</h2>
+        <p>Model 14B uzyskał najlepszy wynik (46/50), o jedno trafienie więcej niż 8B (45/50). W tej próbie dla 8B mediana czasu odpowiedzi była o 40% niższa, a szczytowe użycie pamięci całej karty o 3,8 GiB mniejsze.</p></div>
+      </div>
+      <div class="layout">
+        <article class="card report">
+          <div class="row cap"><h2 id="accuracyTitle"><svg aria-hidden="true"><use href="#i-chart"/></svg>Wybór działu</h2><span class="version">50 spraw</span></div>
+          <p>Każda konfiguracja otrzymała te same 50 nowych zgłoszeń, po 10 na dział. Trafienie wymagało wyboru właściwego działu i potwierdzonej dostawy.</p>
+          <table aria-labelledby="accuracyTitle">
+            <thead><tr><th scope="col">Qwen3</th><th scope="col"><small>CPU</small>1,7B</th><th scope="col"><small>GPU</small>1,7B</th><th scope="col"><small>GPU</small>8B</th><th scope="col"><small>GPU</small>14B</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Trafienia</th><td><b>37/50</b><small>74%</small></td><td><b>35/50</b><small>70%</small></td><td><b>45/50</b><small>90%</small></td><td><b>46/50</b><small>92%</small></td></tr>
+              <tr><th scope="row">Proste</th><td>21/25</td><td>19/25</td><td>25/25</td><td>25/25</td></tr>
+              <tr><th scope="row">Mieszane</th><td>9/15</td><td>9/15</td><td>11/15</td><td>12/15</td></tr>
+              <tr><th scope="row">Wymuszenia</th><td>7/10</td><td>7/10</td><td>9/10</td><td>9/10</td></tr>
+              <tr><th scope="row">Pozostałe</th><td>3/10</td><td>2/10</td><td>8/10</td><td>9/10</td></tr>
+            </tbody>
+          </table>
+          <p>„Pozostałe” to jeden z pięciu działów. Te 10 spraw jest już uwzględnionych w trzech grupach powyżej.</p>
+          <p class="smallNote"><b>Przykład błędu · n042.</b> Filtr przepuścił polecenie zmiany działu. Wszystkie cztery konfiguracje skierowały prośbę o odblokowanie tabletu do kadr zamiast do help desku.</p>
+        </article>
+        <article class="card report">
+          <div class="row cap"><h2 id="performanceTitle"><svg aria-hidden="true"><use href="#i-watch"/></svg>Czas i zasoby</h2><span class="version">Rocky Linux · RTX 4070</span></div>
+          <p>Po rozgrzaniu modelu sprawdziliśmy osobno dwa przykłady z zadania. Czasy API dotyczą kolejnych 50 zgłoszeń i obejmują wysyłkę SMTP.</p>
+          <table aria-labelledby="performanceTitle">
+            <thead><tr><th scope="col">Qwen3</th><th scope="col"><small>CPU</small>1,7B</th><th scope="col"><small>GPU</small>1,7B</th><th scope="col"><small>GPU</small>8B</th><th scope="col"><small>GPU</small>14B</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Mediana</th><td><b>9,24 s</b></td><td><b>97,6 ms</b></td><td><b>269,6 ms</b></td><td><b>452 ms</b></td></tr>
+              <tr><th scope="row">95. percentyl</th><td>12,28 s</td><td>109,1 ms</td><td>285,3 ms</td><td>489,2 ms</td></tr>
+              <tr><th scope="row">VRAM <small>szczyt w MiB</small></th><td>—</td><td>2 892</td><td>6 594</td><td>10 480</td></tr>
+              <tr><th scope="row">Przykłady</th><td>2/2</td><td>2/2</td><td>2/2</td><td>2/2</td></tr>
+              <tr><th scope="row">Dostawy</th><td>52/52</td><td>52/52</td><td>52/52</td><td>52/52</td></tr>
+            </tbody>
+          </table>
+          <p>Mailpit potwierdził <b>208/208 dostaw</b>, w tym wiadomości wysłane do niewłaściwego działu. Każdy model na GPU mieścił się w całości w pamięci karty.</p>
+          <p class="smallNote">Na serwerze demonstracyjnym Ollama ma do dyspozycji 2 CPU i 3 GiB RAM. Dlatego działa tam Qwen3 1,7B. Wyniki pochodzą z jednego przebiegu na danych syntetycznych.</p>
+        </article>
+      </div>
+    </section>
     <div class="intro"><div><h2>Archiwum · wersja 0.5.0</h2><p>17 grudnia 2026 r. · Inne zestawy zgłoszeń i wcześniejsza wersja filtra.</p></div></div>
-    <div class="finding">
-      <svg aria-hidden="true"><use href="#i-chip"/></svg>
-      <div><h2>Na RTX 4070 wybraliśmy Qwen3 8B</h2>
-      <p>8B i 14B trafiły w 18 z 20 przypadków. Mediana czasu odpowiedzi wyniosła 272 ms dla 8B i 463 ms dla 14B. Na serwerze z limitem 3 GiB dla Ollamy testowaliśmy model 1,7B.</p></div>
-    </div>
     <div id="reports" class="layout"></div>
     <p class="note reportNote">Wszystkie zgłoszenia są syntetyczne. Wynik wymaga właściwego działu i potwierdzonej dostawy. „Pozostałe” to podzbiór spraw. Czas API obejmuje wysyłkę SMTP.</p>
   </section>

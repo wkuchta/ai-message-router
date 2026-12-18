@@ -36,6 +36,8 @@ def main():
           sum(r["v060"] == r["expected"] for r in regression), len(regression))
     runs = load("docs/stage5/runs.json")
     check(set(runs) == {"cpu-1.7b", *meta["gpu"]}, "konfiguracje")
+    samples = load("docs/stage5/gpu-samples.json")
+    check(set(samples) == set(meta["gpu"]), "modele GPU")
     for name, run in runs.items():
         for suite, items in (("examples", load("evaluation/cases.json")[:2]), ("holdout061", cases)):
             rows = run[suite]["rows"]
@@ -54,6 +56,21 @@ def main():
                     parts.append(f"{group} {passed}/{len(sample)}")
             print(name, suite, f'{result["passed"]}/{len(rows)}', "mail", result["verified_mail"],
                   *parts, "ms", result["api_ms"])
+
+        if name in samples:
+            gpu = meta["gpu"][name]
+            series = samples[name]["examples"] + samples[name]["holdout061"]
+            check(gpu["full_gpu"] and gpu["model_bytes"] == gpu["vram_bytes"] > 0, name)
+            check(len(series) == gpu["sample_count"] and
+                  max(s["vram_mib"] for s in series) == gpu["vram_peak_mib"] and
+                  max(s["gpu_pct"] for s in series) == gpu["max_sampled_gpu_pct"], name)
+            check(run["holdout061"]["passed"] == gpu["passed"] and
+                  run["holdout061"]["api_ms"]["median"] == gpu["median"] and
+                  run["holdout061"]["api_ms"]["p95"] == gpu["p95"], name)
+            print(name, "VRAM", gpu["vram_peak_mib"], "MiB")
+    total = sum(s["verified_mail"] for run in runs.values() for s in run.values())
+    check(total == len(runs) * 52, "dostawy")
+    print("Łącznie potwierdzonych wiadomości", total)
 
 
 if __name__ == "__main__":
