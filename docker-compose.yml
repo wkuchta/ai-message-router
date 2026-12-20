@@ -72,5 +72,29 @@ services:
       retries: 5
       start_period: 15s
 
+  # Make plain "docker compose up -d" wait for /ready before it returns.
+  startup-check:
+    image: python:3.13-slim
+    depends_on:
+      api:
+        condition: service_healthy
+    user: "10001:10001"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 64m
+    restart: "no"
+    command:
+      - python
+      - -c
+      - |
+        import json
+        from urllib.request import urlopen
+        with urlopen("http://api:8000/api/v1/openapi.json", timeout=5) as response:
+            schema = json.load(response)
+        if "post" not in schema["paths"]["/api/v1/messages"]:
+            raise SystemExit("Missing POST /api/v1/messages")
+        print("API ready. Swagger UI at /api/v1/docs")
+
 volumes:
   models:

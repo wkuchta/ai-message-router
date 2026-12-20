@@ -10,7 +10,9 @@ W katalogu z plikiem `docker-compose.yml` uruchom
 docker compose up -d
 ```
 
-Usługa `model-init` czeka na Ollamę, przy pierwszym starcie pobiera wagi `qwen3:1.7b` (ok. 1,4 GB), sprawdza obsługę narzędzi, wykonuje próbne zapytanie do modelu z definicją narzędzia i weryfikuje połączenie z SMTP. Dopiero po jej poprawnym zakończeniu Compose uruchamia API. Pierwszy start zależy od szybkości łącza i dysku. Przy kolejnych uruchomieniach wagi pozostają w wolumenie. Status `Exited (0)` dla `model-init` jest prawidłowy. Po podmianie kodu w istniejącej instalacji wykonaj `docker compose up -d --build`.
+Usługa `model-init` czeka na Ollamę, przy pierwszym starcie pobiera wagi `qwen3:1.7b` (ok. 1,4 GB), sprawdza obsługę narzędzi, wykonuje próbne zapytanie do modelu z definicją narzędzia i weryfikuje połączenie z SMTP. Dopiero po jej poprawnym zakończeniu Compose uruchamia API. Pierwszy start zależy od szybkości łącza i dysku. Przy kolejnych uruchomieniach wagi pozostają w wolumenie.
+
+Usługa `startup-check` zależy od stanu `service_healthy` API. Dzięki temu zwykłe `docker compose up -d` czeka na gotowość API, zanim rozpocznie sprawdzanie schematu OpenAPI. Samo sprawdzenie schematu może zakończyć się chwilę po powrocie polecenia. Status `Exited (0)` jest prawidłowy dla `model-init` i `startup-check`. Po podmianie kodu w istniejącej instalacji wykonaj `docker compose up -d --build`.
 
 | Adres domyślny | Co można sprawdzić |
 |---|---|
@@ -20,7 +22,7 @@ Usługa `model-init` czeka na Ollamę, przy pierwszym starcie pobiera wagi `qwen
 | [Gotowość](http://127.0.0.1:8000/ready) | Dostępność modelu z obsługą narzędzi oraz odpowiedź SMTP |
 | [Stan procesu](http://127.0.0.1:8000/health) | Dostępność samego API |
 
-Jeśli port jest zajęty, ustaw `API_PORT` lub `MAILPIT_PORT` przed startem i otwórz odpowiedni adres ręcznie. Podgląd działa przez API i nie wymaga bezpośredniego połączenia przeglądarki z Mailpitem. Przy problemach sprawdź `docker compose ps -a` oraz `docker compose logs --tail=60 model-init ollama api`.
+Jeśli port jest zajęty, ustaw `API_PORT` lub `MAILPIT_PORT` przed startem i otwórz odpowiedni adres ręcznie. Podgląd działa przez API i nie wymaga bezpośredniego połączenia przeglądarki z Mailpitem. Przy problemach sprawdź `docker compose ps -a` oraz `docker compose logs --tail=60 model-init ollama api startup-check`.
 
 ## Pierwsze zgłoszenie
 

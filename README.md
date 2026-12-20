@@ -1,16 +1,18 @@
 # AI Message Router 0.6.1
 
-Aplikacja przyjmuje adres nadawcy i treść zgłoszenia. Lokalny model Qwen3 wskazuje jeden z pięciu działów w wywołaniu narzędzia `send_email`. FastAPI sprawdza argumenty, a narzędzie wysyła do testowej skrzynki Mailpit oryginalną wiadomość z adresem nadawcy w nagłówku `Reply-To`. Cały przepływ można sprawdzić w panelu lub przez API.
+Router przyjmuje zgłoszenia przez formularz i API. Lokalny model Qwen3 wybiera dział i zwraca wywołanie narzędzia `send_email`. FastAPI sprawdza, czy dział jest na liście pięciu dozwolonych odbiorców, i wysyła oryginalną wiadomość do testowej skrzynki Mailpit. W podglądzie zobaczysz adres odbiorcy, treść i nagłówek `Reply-To` z adresem nadawcy.
 
 ## Uruchomienie
 
-W katalogu z plikiem `docker-compose.yml` wykonaj
+Potrzebujesz Dockera z Compose w wersji 2 lub nowszej. Domyślnie model działa na CPU. Kontener Ollamy ma limit 2 CPU i 3 GiB RAM. Pierwsze uruchomienie wymaga internetu do pobrania obrazów, pakietów i modelu (ok. 1,4 GB).
+
+Wszystkie usługi uruchomisz z katalogu głównego projektu.
 
 ```bash
 docker compose up -d
 ```
 
-Wystarczy Docker z Compose v2 lub nowszym. Domyślna konfiguracja korzysta z CPU. Pierwsze uruchomienie wymaga internetu do pobrania obrazów, pakietów i wag. Usługa `model-init` czeka na Ollamę, pobiera Qwen3 1,7B, rozgrzewa model próbnym wywołaniem bez wysyłki i sprawdza SMTP. Stan `Exited (0)` po inicjalizacji jest prawidłowy. API startuje po zakończeniu tej usługi.
+Usługa `model-init` pobiera Qwen3 1,7B, rozgrzewa model bez wysyłania maila i sprawdza połączenie z SMTP. Następnie startuje API. Compose czeka na poprawną odpowiedź z `/ready`, zanim uruchomi `startup-check`. Ta usługa sprawdza, czy schemat OpenAPI zawiera `POST /api/v1/messages`. Wynik `Exited (0)` dla `model-init` i `startup-check` oznacza, że obie usługi zakończyły pracę prawidłowo.
 
 | Gdzie wejść | Co można sprawdzić |
 |---|---|
@@ -28,7 +30,7 @@ curl -i http://127.0.0.1:8000/api/v1/messages \
   -d '{"email":"jan.nowak@example.com","message":"Chciałbym zgłosić urlop na jutro."}'
 ```
 
-Oczekiwany wynik to HTTP 200, dział `kadry` i jedna wiadomość w Mailpicie. Wyszukaj w skrzynce zwrócony `request_id`. Sprawdź adres `kadry@example.com`, oryginał tekstu i nagłówek `Reply-To: jan.nowak@example.com`.
+Oczekiwany wynik to HTTP 200, dział `kadry` i jedna wiadomość w Mailpicie. Wyszukaj w skrzynce identyfikator `request_id` z odpowiedzi API. Sprawdź adres `kadry@example.com`, treść wiadomości i nagłówek `Reply-To: jan.nowak@example.com`.
 
 W panelu wybierz **Komputer → Wyślij zgłoszenie → Podgląd maila**. Wiadomość „Nie działa mi komputer” powinna trafić do `help-desk@example.com`. Jeśli odczyt skrzynki się nie powiedzie, wybierz „Sprawdź Mailpit ponownie”. Ponowna wysyłka utworzy kolejne zgłoszenie.
 
@@ -87,6 +89,6 @@ docker compose exec -T api python benchmark.py --holdout061 --json --rows
 docker compose down
 ```
 
-Kod wyjścia 1 benchmarku oznacza co najmniej jedną rozbieżność. W raporcie sprawdź osobno błędy API, potwierdzenia dostawy i pomyłki w wyborze działu. Przy problemach ze startem sprawdź `docker compose ps -a` oraz `docker compose logs --tail=60 model-init ollama api`. Po zmianie kodu użyj `docker compose up -d --build`. Zatrzymanie przez `down` zachowuje wagi na kolejny start.
+Kod wyjścia 1 benchmarku oznacza co najmniej jedną rozbieżność. W raporcie sprawdź osobno błędy API, potwierdzenia dostawy i pomyłki w wyborze działu. Przy problemach ze startem sprawdź `docker compose ps -a` oraz `docker compose logs --tail=60 model-init ollama api startup-check`. Po zmianie kodu użyj `docker compose up -d --build`. Zatrzymanie przez `down` zachowuje wagi na kolejny start.
 
 API analizuje jedną wiadomość naraz. Równoległe żądanie otrzymuje HTTP 429 i `Retry-After`. Używaj fikcyjnych danych. Podstawowa konfiguracja wystawia API i pełną skrzynkę wyłącznie na pętli zwrotnej. [Opcjonalna brama demonstracyjna](deploy/demo/README.md) ogranicza dostęp do panelu i pojedynczego podglądu. Przy udostępnieniu zdalnym potrzebne jest jeszcze HTTPS lub zabezpieczony tunel.
